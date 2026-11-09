@@ -1,0 +1,6 @@
+@import url("./theme.css");
+.monitor-coverage{margin:0 0 20px;padding:12px 16px;border:1px solid var(--line,#dce4de);border-radius:12px;font-size:12px;line-height:1.8;color:var(--muted,#6a7770)}
+.monitor-coverage summary{cursor:pointer;font-weight:600}.monitor-coverage ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:4px 20px;padding-left:18px}.monitor-coverage p{margin:8px 0}.call-state{font-size:11px;color:var(--muted,#6a7770);margin:8px 0}.rank{display:inline-block;margin:8px 0 2px}.source-details .evidence{font-size:11px;line-height:1.7;overflow-wrap:anywhere}.event-card .waiting{font-size:21px}.event-card .card-track{overflow-wrap:anywhere}.shanghai-time span{white-space:normal}
+
+.scope-note{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12px;margin:0 0 12px;color:var(--muted,#6a7770)}
+.scope-note[hidden]{display:none}

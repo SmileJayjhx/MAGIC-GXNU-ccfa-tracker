@@ -1,0 +1,159 @@
+{
+  "ran_at": "2026-11-09T04:09:40Z",
+  "catalog_ok": true,
+  "workshop_ok": null,
+  "workshops_enabled": false,
+  "catalog_conferences": 383,
+  "selected_conferences": 10,
+  "main_events": 10,
+  "official_events": 9,
+  "workshop_events": 0,
+  "journal_events": 53,
+  "discovery_links": 38,
+  "official_sources": [
+    {
+      "source_id": "neurips26-paiec",
+      "url": "https://aims.stanford.edu/competition",
+      "ok": true,
+      "http_status": 200,
+      "checked_at": "2026-11-09T04:09:58+00:00",
+      "sha256": "989c08848f15887c099dd25a11931b3ce8d66dbc347f2ddd3b4bad9634824b1e",
+      "event_count": 1
+    },
+    {
+      "source_id": "www27-dates",
+      "url": "https://www2027.thewebconf.org/important-dates/",
+      "ok": true,
+      "http_status": 200,
+      "checked_at": "2026-11-09T04:09:59+00:00",
+      "sha256": "40bdbb0b5ad9aab87b40f101268819822c77b3d05dd287d3083d097e717e47a4",
+      "event_count": 6
+    },
+    {
+      "source_id": "kdd27-ads",
+      "url": "https://kdd2027.kdd.org/applied-data-science-ads-track-call-for-papers/",
+      "ok": true,
+      "http_status": 200,
+      "checked_at": "2026-11-09T04:10:00+00:00",
+      "sha256": "021efcc979e15fefb56c3bc7b89a9e726f438c3000a8516460ae258bf2fd3b0c",
+      "event_count": 1
+    },
+    {
+      "source_id": "kdd27-datasets",
+      "url": "https://kdd2027.kdd.org/datasets-and-benchmarks-track-call-for-papers/",
+      "ok": true,
+      "http_status": 200,
+      "checked_at": "2026-11-09T04:10:01+00:00",
+      "sha256": "9070b3f77e4ea83b81a67fa1b4b2350f4a0a00704287fce2a4004ca5270b2e69",
+      "event_count": 1
+    },
+    {
+      "source_id": "kdd27-ai4science",
+      "url": "https://kdd2027.kdd.org/ai4sciences-track-call-for-papers/",
+      "ok": true,
+      "http_status": 200,
+      "checked_at": "2026-11-09T04:10:01+00:00",
+      "sha256": "43fdd778cbb1d1d9059a41cff6ea9ed170b3911664b1cf4fd42569e735160965",
+      "event_count": 1
+    }
+  ],
+  "journal_sources": [
+    {
+      "source_id": "tpami-cs-calls",
+      "journal": "TPAMI",
+      "url": "https://www.computer.org/publications/author-resources/calls-for-papers",
+      "ok": true,
+      "http_status": 200,
+      "checked_at": "2026-11-09T04:10:05+00:00",
+      "discovered": 0
+    },
+    {
+      "source_id": "tkde-cs-calls",
+      "journal": "TKDE",
+      "url": "https://www.computer.org/publications/author-resources/calls-for-papers",
+      "ok": true,
+      "http_status": 200,
+      "checked_at": "2026-11-09T04:10:05+00:00",
+      "discovered": 0
+    },
+    {
+      "source_id": "tvcg-cs-calls",
+      "journal": "TVCG",
+      "url": "https://www.computer.org/publications/author-resources/calls-for-papers",
+      "ok": true,
+      "http_status": 200,
+      "checked_at": "2026-11-09T04:10:05+00:00",
+      "discovered": 0
+    },
+    {
+      "source_id": "ijcv-collections",
+      "journal": "IJCV",
+      "url": "https://link.springer.com/journal/11263/collections",
+      "ok": true,
+      "http_status": 200,
+      "checked_at": "2026-11-09T04:10:08+00:00",
+      "discovered": 46
+    },
+    {
+      "source_id": "jmlr-special-issues",
+      "journal": "JMLR",
+      "url": "https://www.jmlr.org/special_issues/list.html",
+      "ok": true,
+      "http_status": 200,
+      "checked_at": "2026-11-09T04:10:04+00:00",
+      "discovered": 1
+    },
+    {
+      "source_id": "pr-publisher-calls",
+      "journal": "PR",
+      "url": "https://www.sciencedirect.com/journal/pattern-recognition/about/call-for-papers",
+      "ok": false,
+      "http_status": 403,
+      "checked_at": "2026-11-09T04:10:06+00:00",
+      "discovered": 0
+    },
+    {
+      "source_id": "ai-publisher-calls",
+      "journal": "AI",
+      "url": "https://www.sciencedirect.com/journal/artificial-intelligence/about/call-for-papers",
+      "ok": false,
+      "http_status": 403,
+      "checked_at": "2026-11-09T04:10:07+00:00",
+      "discovered": 0
+    },
+    {
+      "source_id": "tip-sps-calls",
+      "journal": "TIP",
+      "url": "https://signalprocessingsociety.org/event-categories/special-issue-deadlines",
+      "ok": true,
+      "http_status": 200,
+      "checked_at": "2026-11-09T04:10:09+00:00",
+      "discovered": 0
+    },
+    {
+      "source_id": "tmm-sps-calls",
+      "journal": "TMM",
+      "url": "https://signalprocessingsociety.org/event-categories/special-issue-deadlines",
+      "ok": true,
+      "http_status": 200,
+      "checked_at": "2026-11-09T04:10:09+00:00",
+      "discovered": 2
+    },
+    {
+      "source_id": "pr-discovery-fallback",
+      "journal": "PR",
+      "url": "https://www.myhuiban.com/journal/198",
+      "ok": true,
+      "http_status": 200,
+      "checked_at": "2026-11-09T04:10:12+00:00",
+      "discovered": 3
+    }
+  ],
+  "details_checked": 32,
+  "details_pending": 20,
+  "warnings": [
+    "PR: journal index unavailable",
+    "AI: journal index unavailable"
+  ],
+  "offline": false
+}

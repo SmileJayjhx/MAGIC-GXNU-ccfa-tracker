@@ -1,0 +1,74 @@
+{
+  "verified_at": "2026-11-07T06:32:09+00:00",
+  "catalog": "第七版（2026年），2026-04-09勘误后正式版",
+  "publisher": "中国计算机学会",
+  "source_url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/",
+  "pdf_url": "https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F",
+  "pdf_sha256": "271b630b576bf8a4f802e767f5694caded93680e22b3a19bef7902591c45c1d3",
+  "journals": [
+    {
+      "journal": "TPAMI",
+      "ccf_rank": "A",
+      "institution_rank": "A",
+      "pdf_page": 51,
+      "exception": false
+    },
+    {
+      "journal": "TKDE",
+      "ccf_rank": "A",
+      "institution_rank": "A",
+      "pdf_page": 32,
+      "exception": false
+    },
+    {
+      "journal": "PR",
+      "ccf_rank": "B",
+      "institution_rank": "A",
+      "pdf_page": 53,
+      "exception": true
+    },
+    {
+      "journal": "IJCV",
+      "ccf_rank": "A",
+      "institution_rank": "A",
+      "pdf_page": 51,
+      "exception": false
+    },
+    {
+      "journal": "JMLR",
+      "ccf_rank": "A",
+      "institution_rank": "A",
+      "pdf_page": 51,
+      "exception": false
+    },
+    {
+      "journal": "AI",
+      "ccf_rank": "A",
+      "institution_rank": "A",
+      "pdf_page": 51,
+      "exception": false
+    },
+    {
+      "journal": "TIP",
+      "ccf_rank": "A",
+      "institution_rank": "A",
+      "pdf_page": 44,
+      "exception": false
+    },
+    {
+      "journal": "TMM",
+      "ccf_rank": "A",
+      "institution_rank": "A",
+      "pdf_page": 44,
+      "exception": false
+    },
+    {
+      "journal": "TVCG",
+      "ccf_rank": "A",
+      "institution_rank": "A",
+      "pdf_page": 44,
+      "exception": false
+    }
+  ],
+  "institution_exception_basis": "用户明确指定：PR在所在单位按A类绩效计算。"
+}

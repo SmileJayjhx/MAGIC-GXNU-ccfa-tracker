@@ -1,0 +1,136 @@
+[
+  {
+    "url": "https://aaai.org/conference/aaai/aaai-27/",
+    "final_url": "https://aaai.org/conference/aaai/aaai-27/",
+    "http_status": 200,
+    "ok": true,
+    "checked_at": "2026-11-06T07:42:38+00:00",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "cache-control": "max-age=600, must-revalidate",
+      "last-modified": "Fri, 06 Nov 2026 07:39:11 GMT"
+    },
+    "sha256": "23951df52a06741f2cc66c75cbf359320d48ceb56a192c681d7e6b451bf768eb",
+    "bytes": 199643
+  },
+  {
+    "url": "https://cvpr.thecvf.com/Conferences/2027",
+    "final_url": "https://cvpr.thecvf.com/Conferences/2027",
+    "http_status": 200,
+    "ok": true,
+    "checked_at": "2026-11-06T07:42:41+00:00",
+    "headers": {
+      "content-security-policy": "frame-src 'self' cvpr.thecvf.com *.cvpr.thecvf.com slideslive.com *.braintreegateway.com *.youtube.com *.youtube-nocookie.com *.google.com bytez.com *.vimeo.com vimeo.com youtube.com; font-src 'self' www.gstatic.com fonts.gstatic.com cdnjs.cloudflare.com *.fontawesome.com cdn.jsdelivr.net data:; worker-src 'self' blob: data:; form-action 'self' atconf://* iclr://* icml://* neurips://* colm://*; upgrade-insecure-requests; connect-src 'self' cvpr.thecvf.com wss://vite.cvpr.thecvf.com *.cvpr.thecvf.com *.fontawesome.com cdn.jsdelivr.net slideslive.com *.sandbox.braintree-api.com *.braintreegateway.com *.braintree-api.com *.api.osano.com cmp.osano.com wss://chat.stream-io-api.com chat.stream-io-api.com *.stream-io-api.com px.ads.linkedin.com snap.licdn.com firestore.googleapis.com *.googleapis.com *.algolianet.com *.algolia.net *.google-analytics.com *.analytics.google.com *.googletagmanager.com www.google.com; frame-ancestors 'self'; media-src 'self' cvpr.thecvf.com *.cvpr.thecvf.com *.gstatic.com *.cmp.osano.com cmp.osano.com px.ads.linkedin.com snap.licdn.com *.googleapis.com *.stream-io-cdn.com blob:; style-src 'self' 'unsafe-inline' cdnjs.cloudflare.com cdn.jsdelivr.net *.googleapis.com cdn.jsdelivr.net/npm/bootstrap* *.bootstrapcdn.com *.fontawesome.com ieee.org *.braintreegateway.com *.ieee.org snap.licdn.com data:; img-src 'self' * blob: data:; base-uri 'self'; script-src 'self' 'nonce-TF8Lv+yhv1kNGIVor+qR0A==' cvpr.thecvf.com *.cvpr.thecvf.com *.cvpr.thecvf.com:5173 *.cvpr.thecvf.com:5174 js.braintreegateway.com cdn.jsdelivr.net code.jquery.com cdnjs.cloudflare.com www.gstatic.com d3js.org *.bootstrapcdn.com slideslive.com *.googleapis.com *.googletagmanager.com *.google-analytics.com kit.fontawesome.com *.fontawesome.com ieee.org *.google.com cmp.osano.com *.cmp.osano.com snap.licdn.com *.algolia.net *.algolianet.com; default-src 'self' cvpr.thecvf.com *.cvpr.thecvf.com *.gstatic.com *.cmp.osano.com cmp.osano.com px.ads.linkedin.com snap.licdn.com *.googleapis.com; report-uri /csp-violation-report/",
+      "x-frame-options": "SAMEORIGIN",
+      "content-type": "text/html; charset=utf-8"
+    },
+    "sha256": "013b2783826db30dbdd227c8939e69259fb92154b4d8a3d83dff3a9bce23642a",
+    "bytes": 38614
+  },
+  {
+    "url": "https://iclr.cc/Conferences/2027",
+    "final_url": "https://iclr.cc/Conferences/2027",
+    "http_status": 0,
+    "ok": false,
+    "checked_at": "2026-11-06T07:42:41+00:00",
+    "headers": {},
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "url": "https://icml.cc/Conferences/2027",
+    "final_url": "https://icml.cc/Conferences/2027",
+    "http_status": 200,
+    "ok": true,
+    "checked_at": "2026-11-06T07:42:39+00:00",
+    "headers": {
+      "content-security-policy": "base-uri 'self'; default-src 'self' icml.cc *.icml.cc *.gstatic.com *.cmp.osano.com cmp.osano.com px.ads.linkedin.com snap.licdn.com *.googleapis.com; frame-src 'self' icml.cc *.icml.cc slideslive.com *.braintreegateway.com *.youtube.com *.youtube-nocookie.com *.google.com bytez.com *.vimeo.com vimeo.com youtube.com; upgrade-insecure-requests; media-src 'self' icml.cc *.icml.cc *.gstatic.com *.cmp.osano.com cmp.osano.com px.ads.linkedin.com snap.licdn.com *.googleapis.com *.stream-io-cdn.com blob:; img-src 'self' * blob: data:; font-src 'self' www.gstatic.com fonts.gstatic.com cdnjs.cloudflare.com *.fontawesome.com cdn.jsdelivr.net data:; style-src 'self' 'unsafe-inline' cdnjs.cloudflare.com cdn.jsdelivr.net *.googleapis.com cdn.jsdelivr.net/npm/bootstrap* *.bootstrapcdn.com *.fontawesome.com ieee.org *.braintreegateway.com *.ieee.org snap.licdn.com data:; frame-ancestors 'self'; form-action 'self' atconf://* iclr://* icml://* neurips://* colm://*; script-src 'self' 'nonce-iq+OtQJwiZKNT+iWArJewA==' icml.cc *.icml.cc *.icml.cc:5173 *.icml.cc:5174 js.braintreegateway.com cdn.jsdelivr.net code.jquery.com cdnjs.cloudflare.com www.gstatic.com d3js.org *.bootstrapcdn.com slideslive.com *.googleapis.com *.googletagmanager.com *.google-analytics.com kit.fontawesome.com *.fontawesome.com ieee.org *.google.com cmp.osano.com *.cmp.osano.com snap.licdn.com *.algolia.net *.algolianet.com; worker-src 'self' blob: data:; connect-src 'self' icml.cc wss://vite.icml.cc *.icml.cc *.fontawesome.com cdn.jsdelivr.net slideslive.com *.sandbox.braintree-api.com *.braintreegateway.com *.braintree-api.com *.api.osano.com cmp.osano.com wss://chat.stream-io-api.com chat.stream-io-api.com *.stream-io-api.com px.ads.linkedin.com snap.licdn.com firestore.googleapis.com *.googleapis.com *.algolianet.com *.algolia.net *.google-analytics.com *.analytics.google.com *.googletagmanager.com www.google.com; report-uri /csp-violation-report/",
+      "x-frame-options": "SAMEORIGIN",
+      "content-type": "text/html; charset=utf-8"
+    },
+    "sha256": "a6412a9db7238292301f6fee98a32ac8265f3f773ef705670b8b57048b4ff21b",
+    "bytes": 68790
+  },
+  {
+    "url": "https://neurips.cc/Conferences/2026",
+    "final_url": "https://neurips.cc/Conferences/2026",
+    "http_status": 200,
+    "ok": true,
+    "checked_at": "2026-11-06T07:42:40+00:00",
+    "headers": {
+      "content-security-policy": "base-uri 'self'; style-src 'self' 'unsafe-inline' cdnjs.cloudflare.com cdn.jsdelivr.net *.googleapis.com cdn.jsdelivr.net/npm/bootstrap* *.bootstrapcdn.com *.fontawesome.com ieee.org *.braintreegateway.com *.ieee.org snap.licdn.com data:; frame-ancestors 'self'; default-src 'self' neurips.cc *.neurips.cc *.gstatic.com *.cmp.osano.com cmp.osano.com px.ads.linkedin.com snap.licdn.com *.googleapis.com; upgrade-insecure-requests; script-src 'self' 'nonce-q5mRVEiAMG+Mw58uVLDcFg==' neurips.cc *.neurips.cc *.neurips.cc:5173 *.neurips.cc:5174 js.braintreegateway.com cdn.jsdelivr.net code.jquery.com cdnjs.cloudflare.com www.gstatic.com d3js.org *.bootstrapcdn.com slideslive.com *.slideslive.com *.googleapis.com *.googletagmanager.com *.google-analytics.com kit.fontawesome.com *.fontawesome.com ieee.org *.google.com cmp.osano.com *.cmp.osano.com snap.licdn.com *.algolia.net *.algolianet.com; font-src 'self' www.gstatic.com fonts.gstatic.com cdnjs.cloudflare.com *.fontawesome.com cdn.jsdelivr.net data:; frame-src 'self' neurips.cc *.neurips.cc slideslive.com *.braintreegateway.com *.youtube.com *.youtube-nocookie.com *.google.com bytez.com *.vimeo.com vimeo.com youtube.com; media-src 'self' neurips.cc *.neurips.cc *.gstatic.com *.cmp.osano.com cmp.osano.com px.ads.linkedin.com snap.licdn.com *.googleapis.com *.stream-io-cdn.com blob:; connect-src 'self' neurips.cc wss://vite.neurips.cc *.neurips.cc *.fontawesome.com cdn.jsdelivr.net slideslive.com *.sandbox.braintree-api.com *.braintreegateway.com *.braintree-api.com *.api.osano.com cmp.osano.com wss://chat.stream-io-api.com chat.stream-io-api.com *.stream-io-api.com px.ads.linkedin.com snap.licdn.com firestore.googleapis.com *.googleapis.com *.algolianet.com *.algolia.net *.google-analytics.com *.analytics.google.com *.googletagmanager.com www.google.com; form-action 'self' atconf://* iclr://* icml://* neurips://* colm://*; worker-src 'self' blob: data:; img-src 'self' * blob: data:; report-uri /csp-violation-report/",
+      "x-frame-options": "SAMEORIGIN",
+      "content-type": "text/html; charset=utf-8"
+    },
+    "sha256": "7bbfacc9a67adef23e78cae37137772dd76ce87c885026e2f362cc9e6a627715",
+    "bytes": 171631
+  },
+  {
+    "url": "https://icdm2027-website.onrender.com/",
+    "final_url": "https://icdm2027-website.onrender.com/",
+    "http_status": 200,
+    "ok": true,
+    "checked_at": "2026-11-06T07:42:43+00:00",
+    "headers": {
+      "content-type": "text/html",
+      "cache-control": "public, max-age=600",
+      "last-modified": "Thu, 05 Nov 2026 02:46:42 GMT"
+    },
+    "sha256": "8675b111b779575825509eee47b044deb9e147b141b71877771cae191b911aef",
+    "bytes": 8984
+  },
+  {
+    "url": "https://sigir2027.org/",
+    "final_url": "https://sigir2027.org/",
+    "http_status": 200,
+    "ok": true,
+    "checked_at": "2026-11-06T07:42:42+00:00",
+    "headers": {
+      "content-type": "text/html; charset=utf-8",
+      "last-modified": "Fri, 06 Nov 2026 03:39:56 GMT",
+      "access-control-allow-origin": "*",
+      "cache-control": "max-age=600"
+    },
+    "sha256": "97a58c924c12ce462351f574acf3addfda4500ec651c63ee00dd8ef8775dd76b",
+    "bytes": 9628
+  },
+  {
+    "url": "https://kdd2027.kdd.org/",
+    "final_url": "https://kdd2027.kdd.org/",
+    "http_status": 200,
+    "ok": true,
+    "checked_at": "2026-11-06T07:42:46+00:00",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "cache-control": "public, max-age=0, s-maxage=2592000",
+      "last-modified": "Fri, 30 Oct 2026 05:13:49 GMT"
+    },
+    "sha256": "80f124eb8b7ceb624c05f6452cdecd0dd4c4f7cf0bc8cac7651bca8cee16b232",
+    "bytes": 61567
+  },
+  {
+    "url": "https://ieeebibm.org/BIBM2026/",
+    "final_url": "https://ieeebibm.org/BIBM2026/",
+    "http_status": 200,
+    "ok": true,
+    "checked_at": "2026-11-06T07:42:43+00:00",
+    "headers": {
+      "last-modified": "Fri, 23 Jan 2026 05:50:57 GMT",
+      "content-type": "text/html"
+    },
+    "sha256": "2e7c738cd050d5caa0e29b6ebf66c02b2d3eb8548cc35b1bada6263516b9ec27",
+    "bytes": 417
+  },
+  {
+    "url": "https://www2027.thewebconf.org/",
+    "final_url": "https://www2027.thewebconf.org/",
+    "http_status": 200,
+    "ok": true,
+    "checked_at": "2026-11-06T07:42:45+00:00",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8"
+    },
+    "sha256": "a4457f67d97975e7f6c1af168e2b4b0637b6be9a5b38bacafed5cf4b48528d33",
+    "bytes": 116077
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "observed_at": "2026-11-07T08:08:22.573Z",
+  "pr_filter_count": 3,
+  "pr_institution_label": true,
+  "pr_unverified_source_label": true,
+  "date_only_label": true,
+  "journal_view_loaded_in_cross_origin_iframe": true,
+  "iframe_340": {
+    "width": 340,
+    "scroll": 340,
+    "intervals_ms": [
+      999,
+      1001,
+      1000,
+      1000,
+      1001,
+      1000,
+      1000,
+      1000
+    ]
+  },
+  "iframe_680": {
+    "width": 680,
+    "scroll": 680,
+    "intervals_ms": [
+      1000,
+      1000,
+      1000,
+      1000,
+      1000,
+      1001,
+      1000,
+      1000
+    ]
+  },
+  "github_cloud": "not verified",
+  "notion_client": "not verified"
+}

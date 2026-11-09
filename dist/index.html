@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="关注会议与期刊专题征稿。明确时区的截止时间转换为上海时间。">
+  <title>DDL Desk · 我的投稿日历</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23162b2a'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%23c6e8bc' stroke-width='4'/%3E%3Cpath d='M32 19v14l9 5' fill='none' stroke='%23c6e8bc' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/style.css?v=3">
+  <script type="module" src="assets/app.js?v=3"></script>
+</head>
+<body>
+<div class="shell">
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="DDL Desk 首页"><span class="brand-icon" aria-hidden="true">◷</span> DDL <span class="brand-light">Desk</span></a>
+    <div class="top-actions"><span class="timezone"><span class="green-dot"></span>上海时间 <span class="muted">UTC+8</span></span><button id="theme" class="icon-button" aria-label="切换深浅主题" title="切换深浅主题">◐</button><button id="share" class="small-button">复制嵌入链接</button></div>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <div><div class="eyebrow">YOUR RESEARCH CALENDAR</div><h1 id="page-title">我的投稿日历<span class="title-dot">.</span></h1><p>会议与期刊专题征稿，关注所有研究方向。</p></div>
+      <div class="clock-wrap"><span class="eyebrow">现在 · ASIA / SHANGHAI</span><time id="clock">正在读取时间…</time></div>
+    </section>
+    <section id="hero" class="hero" aria-label="最近的截止日" hidden></section>
+    <div class="overview" id="overview"><span>正在载入会议…</span></div>
+    <section class="workspace" aria-label="截止日列表">
+      <div class="workspace-head"><div class="tabs" role="tablist" aria-label="内容类型">
+        <button role="tab" aria-selected="true" data-tab="all">全部</button><button role="tab" aria-selected="false" data-tab="main">主会</button><button role="tab" aria-selected="false" data-tab="track">专门赛道</button><button role="tab" aria-selected="false" data-tab="journal">期刊专题</button><button role="tab" aria-selected="false" data-tab="competition">竞赛</button><button role="tab" aria-selected="false" data-tab="discoveries">官网动态 <span id="discovery-count"></span></button>
+      </div><button id="refresh" class="text-button" aria-label="刷新数据">↻ 刷新</button></div>
+      <div id="scope-note" class="scope-note" hidden><span id="scope-label"></span><button id="clear-scope" class="text-button">查看全部会议与期刊</button></div>
+      <div class="filters">
+        <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="搜索会议、赛道或主题" aria-label="搜索会议、赛道或主题"></label>
+        <label><span class="sr-only">会议或期刊</span><select id="conference"><option value="all">全部会议与期刊</option></select></label>
+        <label><span class="sr-only">时间范围</span><select id="range"><option value="all">全部时间</option><option value="30">未来 30 天</option><option value="90">未来 90 天</option><option value="180">未来 180 天</option></select></label>
+        <button id="favorites" class="filter-button" aria-pressed="false">☆ 收藏</button>
+      </div>
+      <div class="list-meta"><span id="result-count"></span><label class="checkbox"><input id="include-past" type="checkbox">包括已截止</label></div>
+      <div id="status" class="status" role="status" hidden></div>
+      <details id="monitor-coverage" class="monitor-coverage"><summary>查看征稿来源与检查情况</summary><div id="monitor-summary"></div></details>
+      <div id="events" class="event-grid"><div class="loading">正在整理截止日…</div></div>
+      <div id="discoveries" class="discovery-grid" hidden></div>
+    </section>
+    <section class="watchlist"><span class="eyebrow">正在关注</span><div id="watchlist"></div></section>
+    <footer><div><strong>DDL Desk</strong><span>会议数据来自 <a href="https://github.com/ccfddl/ccf-deadlines" target="_blank" rel="noopener noreferrer">CCF Deadlines</a> · 期刊专题附出版社来源，补充线索附原始汇总页 · <a href="https://www.ccf.org.cn/Academic_Evaluation/By_category/" target="_blank" rel="noopener noreferrer">CCF 目录</a></span></div><div id="data-status">正在读取数据版本</div><details><summary>时间与更新说明</summary><p>明确的截止时刻统一按 Asia/Shanghai 显示。官网只写日期时保留原始日期，待时刻和时区明确后再显示倒计时。PR 按用户单位的 A 类口径纳入，CCF 原分类仍标为 B。期刊专题是否开放投稿、是否仅限邀请，请查看条目中的原文。Workshop 追踪已停用。官网索引由 GitHub Actions 每 6 小时检查，专题详情分批轮询；运行时间可能延迟。倒计时按设备时钟计算，返回页面会校正。收藏保存在当前浏览器。</p></details></footer>
+  </main>
+</div>
+<div id="toast" class="toast" role="status" hidden></div>
+<noscript>请在浏览器中启用 JavaScript 以显示投稿日历。</noscript>
+</body>
+</html>

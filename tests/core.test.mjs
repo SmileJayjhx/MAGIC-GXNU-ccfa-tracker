@@ -1,0 +1,16 @@
+import{test}from"node:test";
+import assert from"node:assert/strict";
+import{remaining,targetMilestone,dateOnlyMilestone,isClosed,sortTime,chinaTime,escapeHTML}from"../dist/assets/core.js";
+const start=Date.parse("2026-11-06T08:00:00Z");
+test("wall-clock subtraction remains correct after a delayed callback",()=>{const deadline="2026-11-07T08:00:00Z";assert.equal(remaining(deadline,start).total,86400);assert.equal(remaining(deadline,start+6500).total,86394);assert.equal(remaining(deadline,start+15000).total,86385);});
+test("countdown advances one second for each elapsed second",()=>{const deadline="2026-11-07T08:00:00Z";for(let i=0;i<6;i++)assert.equal(remaining(deadline,start+i*1000).total,86400-i);});
+test("passed deadline clamps at zero",()=>{assert.deepEqual(remaining("2026-11-06T08:00:00Z",start+500),{expired:true,total:0,days:0,hours:0,minutes:0,seconds:0});});
+test("invalid and missing deadline is not a countdown",()=>{assert.equal(remaining("TBD",start),null);assert.equal(targetMilestone({milestones:[]},start),null);});
+test("abstract deadline hands off to full paper",()=>{const abstract={kind:"abstract",deadline_utc:"2026-11-06T08:00:00Z"},paper={kind:"paper",deadline_utc:"2026-11-07T08:00:00Z"};assert.equal(targetMilestone({milestones:[paper,abstract]},start-1),abstract);assert.equal(targetMilestone({milestones:[paper,abstract]},start),paper);});
+test("rebuttal and decisions do not look like open submissions",()=>{const paper={kind:"paper",deadline_utc:"2026-11-05T08:00:00Z"};assert.equal(targetMilestone({milestones:[paper,{kind:"rebuttal",deadline_utc:"2026-11-10T08:00:00Z"}]},start),paper);});
+test("Shanghai display ignores the machine's local timezone",()=>{const previous=process.env.TZ;process.env.TZ="America/New_York";assert.equal(chinaTime("2026-11-17T11:59:59Z"),"2026-11-17 19:59:59");process.env.TZ=previous;});
+test("minute precision does not invent seconds in the displayed deadline",()=>assert.equal(chinaTime("2026-11-17T11:59:00Z","minute"),"2026-11-17 19:59"));
+test("date-only journal entry has no invented timestamp countdown",()=>{const event={kind:"journal",milestones:[{kind:"paper",date:"2026-12-15",source_local:"2026-12-15",precision:"date",deadline_utc:null}]};assert.equal(targetMilestone(event,start),null);assert.equal(dateOnlyMilestone(event,start).date,"2026-12-15");assert.ok(Number.isFinite(sortTime(event,start)));assert.equal(isClosed(event,start),false);});
+test("explicitly closed call stays closed even without a deadline",()=>assert.equal(isClosed({call_status:"closed",milestones:[]},start),true));
+test("a date-only deadline gets a full-day uncertainty margin",()=>{const event={milestones:[{kind:"paper",precision:"date",date:"2026-11-06"}]};assert.equal(isClosed(event,Date.parse("2026-11-07T01:00:00Z")),false);assert.equal(isClosed(event,Date.parse("2026-11-08T01:00:00Z")),true);});
+test("HTML data is escaped before rendering",()=>assert.equal(escapeHTML('<img src=x onerror="evil()">'),"&lt;img src=x onerror=&quot;evil()&quot;&gt;"));

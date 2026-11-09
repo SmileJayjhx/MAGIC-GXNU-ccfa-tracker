@@ -1,0 +1,2817 @@
+[
+  {
+    "url": "https://icml.cc/Conferences/2027/Dates",
+    "final_url": "https://icml.cc/Conferences/2027/Dates",
+    "http_status": 200,
+    "ok": true,
+    "checked_at": "2026-11-06T08:10:44+00:00",
+    "headers": {
+      "content-security-policy": "frame-ancestors 'self'; connect-src 'self' icml.cc wss://vite.icml.cc *.icml.cc *.fontawesome.com cdn.jsdelivr.net slideslive.com *.sandbox.braintree-api.com *.braintreegateway.com *.braintree-api.com *.api.osano.com cmp.osano.com wss://chat.stream-io-api.com chat.stream-io-api.com *.stream-io-api.com px.ads.linkedin.com snap.licdn.com firestore.googleapis.com *.googleapis.com *.algolianet.com *.algolia.net *.google-analytics.com *.analytics.google.com *.googletagmanager.com www.google.com; style-src 'self' 'unsafe-inline' cdnjs.cloudflare.com cdn.jsdelivr.net *.googleapis.com cdn.jsdelivr.net/npm/bootstrap* *.bootstrapcdn.com *.fontawesome.com ieee.org *.braintreegateway.com *.ieee.org snap.licdn.com data:; script-src 'self' 'nonce-9Cshz8qSszhmphCgHQg92Q==' icml.cc *.icml.cc *.icml.cc:5173 *.icml.cc:5174 js.braintreegateway.com cdn.jsdelivr.net code.jquery.com cdnjs.cloudflare.com www.gstatic.com d3js.org *.bootstrapcdn.com slideslive.com *.googleapis.com *.googletagmanager.com *.google-analytics.com kit.fontawesome.com *.fontawesome.com ieee.org *.google.com cmp.osano.com *.cmp.osano.com snap.licdn.com *.algolia.net *.algolianet.com; media-src 'self' icml.cc *.icml.cc *.gstatic.com *.cmp.osano.com cmp.osano.com px.ads.linkedin.com snap.licdn.com *.googleapis.com *.stream-io-cdn.com blob:; frame-src 'self' icml.cc *.icml.cc slideslive.com *.braintreegateway.com *.youtube.com *.youtube-nocookie.com *.google.com bytez.com *.vimeo.com vimeo.com youtube.com; form-action 'self' atconf://* iclr://* icml://* neurips://* colm://*; default-src 'self' icml.cc *.icml.cc *.gstatic.com *.cmp.osano.com cmp.osano.com px.ads.linkedin.com snap.licdn.com *.googleapis.com; upgrade-insecure-requests; font-src 'self' www.gstatic.com fonts.gstatic.com cdnjs.cloudflare.com *.fontawesome.com cdn.jsdelivr.net data:; worker-src 'self' blob: data:; img-src 'self' * blob: data:; base-uri 'self'; report-uri /csp-violation-report/",
+      "content-type": "text/html; charset=utf-8",
+      "x-frame-options": "SAMEORIGIN"
+    },
+    "sha256": "8544abb4887feb1a5daa6f650818498de20c2c00d5318b87affe83f92de9f6a1",
+    "bytes": 50385,
+    "error": null,
+    "links": [
+      {
+        "url": "https://icml.cc/Conferences/2027/Dates",
+        "title": "Skip to yearly menu bar"
+      },
+      {
+        "url": "https://icml.cc/",
+        "title": ""
+      },
+      {
+        "url": "https://icml.cc/FAQ",
+        "title": "Help/FAQ"
+      },
+      {
+        "url": "https://icml.cc/Help/Contact",
+        "title": "Contact ICML"
+      },
+      {
+        "url": "https://icml.cc/Profile/create",
+        "title": "Create Profile"
+      },
+      {
+        "url": "https://icml.cc/yearly-document/CodeOfConduct",
+        "title": "Code of Conduct"
+      },
+      {
+        "url": "https://icml.cc/public/PrivacyPolicy",
+        "title": "Privacy Policy"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2026/Press",
+        "title": "Press"
+      },
+      {
+        "url": "https://icml.cc/public/JournalToConference",
+        "title": "Journal To Conference Track"
+      },
+      {
+        "url": "https://icml.cc/careers",
+        "title": "Careers"
+      },
+      {
+        "url": "https://icml.cc/Downloads",
+        "title": "Downloads"
+      },
+      {
+        "url": "https://icml.cc/public/Inclusion",
+        "title": "Inclusion"
+      },
+      {
+        "url": "https://icml.cc/Conferences/FutureMeetings",
+        "title": "Future Meetings"
+      },
+      {
+        "url": "https://icml.cc/MyStuff",
+        "title": "My Stuff"
+      },
+      {
+        "url": "https://icml.cc/accounts/login?nextp=/.well-known/passkey-endpoints ",
+        "title": "Login"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027",
+        "title": "2027"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2026",
+        "title": "2026"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2025",
+        "title": "2025"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2024",
+        "title": "2024"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2023",
+        "title": "2023"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2022",
+        "title": "2022"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2021/index.html",
+        "title": "2021"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2020/",
+        "title": "2020"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2019/",
+        "title": "2019"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2018",
+        "title": "2018"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2017",
+        "title": "2017"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2016",
+        "title": "2016"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2015",
+        "title": "2015"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2014",
+        "title": "2014"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2013",
+        "title": "2013"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2012",
+        "title": "2012"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2011",
+        "title": "2011"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2010",
+        "title": "2010"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2009",
+        "title": "2009"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2008",
+        "title": "2008"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2007",
+        "title": "2006"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2005",
+        "title": "2005"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2002",
+        "title": "2002"
+      },
+      {
+        "url": "https://icml.cc/Conferences/1996",
+        "title": "1996"
+      },
+      {
+        "url": "http://www.machinelearning.org/archive.html",
+        "title": "IMLS Archives"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/CallForPapers",
+        "title": "Call for Papers"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/CallForTutorialNominations",
+        "title": "Call for Tutorial Nominations"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/CallForPositionPapers",
+        "title": "Call for Position Papers"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/CallForWorkshops",
+        "title": "Call for Workshops"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/CallForSocials",
+        "title": "Call for Socials and Mentoring"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/CallForTutorials",
+        "title": "Call for Tutorials"
+      },
+      {
+        "url": "https://icml.cc/Expo/applications",
+        "title": "Call for Expo Presentations"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/Committees",
+        "title": "Organizing Committee"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/Board",
+        "title": "ICML Board"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/ProgramCommittee",
+        "title": "Program Committee"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/Sponsors",
+        "title": "2027 Exhibitors"
+      },
+      {
+        "url": "https://icml.cc/sponsorportal",
+        "title": "Portal"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/PosterInstructions",
+        "title": "Poster Instructions"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/AuthorInstructions",
+        "title": "Author Instructions"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/PeerReviewFAQ",
+        "title": "Peer Review FAQ"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/PeerReviewEthics",
+        "title": "Peer-review Ethics"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/ConflictOfInterestDefinitions",
+        "title": "Conflict of Interest Definitions"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/LLM-Policy",
+        "title": "Policy for LLM use in Reviewing"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/ReviewerInstructions",
+        "title": "Reviewer Instructions"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/AreaChairInstructions",
+        "title": "Area Chair Instructions"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/SeniorAreaChairInstructions",
+        "title": "Senior Area Chair Instructions"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/ResearchEthics",
+        "title": "Research Ethics"
+      },
+      {
+        "url": "https://icml.cc/Register2",
+        "title": "Register"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/VisaInformation",
+        "title": "Visa Information"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/ChildCare",
+        "title": "Attending with Children"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/AtTheConference",
+        "title": "At the Conference"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/Hotels",
+        "title": "Hotel"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/FinancialAid",
+        "title": "Volunteer and Financial Aid"
+      },
+      {
+        "url": "https://icml.cc/virtual/2027/index.html",
+        "title": "Conference Site"
+      },
+      {
+        "url": "https://icml.cc/set_timezone?nextp=/Conferences/2027/Dates",
+        "title": "Conference local time zone"
+      },
+      {
+        "url": "https://icml.cc/About",
+        "title": "About ICML"
+      },
+      {
+        "url": "https://proceedings.mlr.press",
+        "title": "ICML Proceedings at PMLR"
+      }
+    ],
+    "text": "2027 Dates and Deadlines Skip to yearly menu bar Skip to main content\nMain Navigation\nICML\nHelp/FAQ\nContact ICML\nCreate Profile\nCode of Conduct\nPrivacy Policy\nPress\nJournal To Conference Track\nCareers\nDownloads\nInclusion\nFuture Meetings\nMy Stuff\nLogin\nSelect Year: (2027)\n2027\n2026\n2025\n2024\n2023\n2022\n2021\n2020\n2019\n2018\n2017\n2016\n2015\n2014\n2013\n2012\n2011\n2010\n2009\n2008\n2007\n2006\n2005\n2004\n2002\n1996\nIMLS Archives\nDates\nCalls\nCall for Papers\nCall for Tutorial Nominations\nCall for Position Papers\nCall for Workshops\nCall for Socials and Mentoring\nCall for Tutorials\nCall for Expo Presentations\nOrganization\nOrganizing Committee\nICML Board\nProgram Committee\nAbout ICML\nExhibitors\n2027 Exhibitors\nPortal\nResources\nPoster Instructions\nAuthor Instructions\nPeer Review FAQ\nPeer-review Ethics\nConflict of Interest Definitions\nPolicy for LLM use in Reviewing\nReviewer Instructions\nArea Chair Instructions\nSenior Area Chair Instructions\nResearch Ethics\nAttend\nRegister\nVisa Information\nAttending with Children\nAt the Conference\nHotel\nVolunteer and Financial Aid\nConference Site\nICML 2027 Meeting Dates\nExpo Day Sat Jul 31st\nTutorials Sun Aug 1st\nMain Conference Mon Aug 2nd through Wed the 4th\nWorkshops Thu Aug 5th through Fri the 6th\nYour time zone is: Conference local time zone Successful Page Load\nICML uses cookies for essential functions only. We do not sell your personal information. Our Privacy Policy » Accept\nThe ICML Logo above may be used on presentations. Right-click and choose download. It is a vector graphic and may be used at any scale.\nUseful links\nAbout ICML\nICML Proceedings at PMLR\nCode of Conduct\nContact\n1269 Law Street, San Diego CA 92109\nEmail\nICML Proceedings at PMLR",
+    "rows": [
+      [
+        "Expo Day",
+        "Sat Jul 31st"
+      ],
+      [
+        "Tutorials",
+        "Sun Aug 1st"
+      ],
+      [
+        "Main Conference",
+        "Mon Aug 2nd through Wed the 4th"
+      ],
+      [
+        "Workshops",
+        "Thu Aug 5th through Fri the 6th"
+      ],
+      [
+        "ICML uses cookies for essential functions only. We do not sell your personal information. Our Privacy Policy »",
+        "Accept"
+      ]
+    ],
+    "row_sections": [
+      "ICML 2027 Meeting Dates",
+      "ICML 2027 Meeting Dates",
+      "ICML 2027 Meeting Dates",
+      "ICML 2027 Meeting Dates",
+      "ICML 2027 Meeting Dates"
+    ],
+    "cache_file": "work/cache/e1d5f33aa358b631d6.html"
+  },
+  {
+    "url": "https://icml.cc/Conferences/2027/CallForPositionPapers",
+    "final_url": "https://icml.cc/Conferences/2027/CallForPositionPapers",
+    "http_status": 200,
+    "ok": true,
+    "checked_at": "2026-11-06T08:10:45+00:00",
+    "headers": {
+      "content-security-policy": "style-src 'self' 'unsafe-inline' cdnjs.cloudflare.com cdn.jsdelivr.net *.googleapis.com cdn.jsdelivr.net/npm/bootstrap* *.bootstrapcdn.com *.fontawesome.com ieee.org *.braintreegateway.com *.ieee.org snap.licdn.com data:; base-uri 'self'; frame-src 'self' icml.cc *.icml.cc slideslive.com *.braintreegateway.com *.youtube.com *.youtube-nocookie.com *.google.com bytez.com *.vimeo.com vimeo.com youtube.com; font-src 'self' www.gstatic.com fonts.gstatic.com cdnjs.cloudflare.com *.fontawesome.com cdn.jsdelivr.net data:; img-src 'self' * blob: data:; form-action 'self' atconf://* iclr://* icml://* neurips://* colm://*; connect-src 'self' icml.cc wss://vite.icml.cc *.icml.cc *.fontawesome.com cdn.jsdelivr.net slideslive.com *.sandbox.braintree-api.com *.braintreegateway.com *.braintree-api.com *.api.osano.com cmp.osano.com wss://chat.stream-io-api.com chat.stream-io-api.com *.stream-io-api.com px.ads.linkedin.com snap.licdn.com firestore.googleapis.com *.googleapis.com *.algolianet.com *.algolia.net *.google-analytics.com *.analytics.google.com *.googletagmanager.com www.google.com; default-src 'self' icml.cc *.icml.cc *.gstatic.com *.cmp.osano.com cmp.osano.com px.ads.linkedin.com snap.licdn.com *.googleapis.com; upgrade-insecure-requests; media-src 'self' icml.cc *.icml.cc *.gstatic.com *.cmp.osano.com cmp.osano.com px.ads.linkedin.com snap.licdn.com *.googleapis.com *.stream-io-cdn.com blob:; frame-ancestors 'self'; worker-src 'self' blob: data:; script-src 'self' 'nonce-nJFfZDhxjLSciGYzjDBV5w==' icml.cc *.icml.cc *.icml.cc:5173 *.icml.cc:5174 js.braintreegateway.com cdn.jsdelivr.net code.jquery.com cdnjs.cloudflare.com www.gstatic.com d3js.org *.bootstrapcdn.com slideslive.com *.googleapis.com *.googletagmanager.com *.google-analytics.com kit.fontawesome.com *.fontawesome.com ieee.org *.google.com cmp.osano.com *.cmp.osano.com snap.licdn.com *.algolia.net *.algolianet.com; report-uri /csp-violation-report/",
+      "content-type": "text/html; charset=utf-8",
+      "x-frame-options": "SAMEORIGIN"
+    },
+    "sha256": "4c8da9bacd58930f0c98247ed0685240eab7197b9430b2d773aa3dd1a0bedf44",
+    "bytes": 48870,
+    "error": null,
+    "links": [
+      {
+        "url": "https://icml.cc/Conferences/2027/CallForPositionPapers",
+        "title": "Skip to yearly menu bar"
+      },
+      {
+        "url": "https://icml.cc/",
+        "title": ""
+      },
+      {
+        "url": "https://icml.cc/FAQ",
+        "title": "Help/FAQ"
+      },
+      {
+        "url": "https://icml.cc/Help/Contact",
+        "title": "Contact ICML"
+      },
+      {
+        "url": "https://icml.cc/Profile/create",
+        "title": "Create Profile"
+      },
+      {
+        "url": "https://icml.cc/yearly-document/CodeOfConduct",
+        "title": "Code of Conduct"
+      },
+      {
+        "url": "https://icml.cc/public/PrivacyPolicy",
+        "title": "Privacy Policy"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2026/Press",
+        "title": "Press"
+      },
+      {
+        "url": "https://icml.cc/public/JournalToConference",
+        "title": "Journal To Conference Track"
+      },
+      {
+        "url": "https://icml.cc/careers",
+        "title": "Careers"
+      },
+      {
+        "url": "https://icml.cc/Downloads",
+        "title": "Downloads"
+      },
+      {
+        "url": "https://icml.cc/public/Inclusion",
+        "title": "Inclusion"
+      },
+      {
+        "url": "https://icml.cc/Conferences/FutureMeetings",
+        "title": "Future Meetings"
+      },
+      {
+        "url": "https://icml.cc/MyStuff",
+        "title": "My Stuff"
+      },
+      {
+        "url": "https://icml.cc/accounts/login?nextp=/.well-known/passkey-endpoints ",
+        "title": "Login"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027",
+        "title": "2027"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2026",
+        "title": "2026"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2025",
+        "title": "2025"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2024",
+        "title": "2024"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2023",
+        "title": "2023"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2022",
+        "title": "2022"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2021/index.html",
+        "title": "2021"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2020/",
+        "title": "2020"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2019/",
+        "title": "2019"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2018",
+        "title": "2018"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2017",
+        "title": "2017"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2016",
+        "title": "2016"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2015",
+        "title": "2015"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2014",
+        "title": "2014"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2013",
+        "title": "2013"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2012",
+        "title": "2012"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2011",
+        "title": "2011"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2010",
+        "title": "2010"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2009",
+        "title": "2009"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2008",
+        "title": "2008"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2007",
+        "title": "2006"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2005",
+        "title": "2005"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2002",
+        "title": "2002"
+      },
+      {
+        "url": "https://icml.cc/Conferences/1996",
+        "title": "1996"
+      },
+      {
+        "url": "http://www.machinelearning.org/archive.html",
+        "title": "IMLS Archives"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/Dates",
+        "title": "Dates"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/CallForPapers",
+        "title": "Call for Papers"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/CallForTutorialNominations",
+        "title": "Call for Tutorial Nominations"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/CallForWorkshops",
+        "title": "Call for Workshops"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/CallForSocials",
+        "title": "Call for Socials and Mentoring"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/CallForTutorials",
+        "title": "Call for Tutorials"
+      },
+      {
+        "url": "https://icml.cc/Expo/applications",
+        "title": "Call for Expo Presentations"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/Committees",
+        "title": "Organizing Committee"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/Board",
+        "title": "ICML Board"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/ProgramCommittee",
+        "title": "Program Committee"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/Sponsors",
+        "title": "2027 Exhibitors"
+      },
+      {
+        "url": "https://icml.cc/sponsorportal",
+        "title": "Portal"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/PosterInstructions",
+        "title": "Poster Instructions"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/AuthorInstructions",
+        "title": "Author Instructions"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/PeerReviewFAQ",
+        "title": "Peer Review FAQ"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/PeerReviewEthics",
+        "title": "Peer-review Ethics"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/ConflictOfInterestDefinitions",
+        "title": "Conflict of Interest Definitions"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/LLM-Policy",
+        "title": "Policy for LLM use in Reviewing"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/ReviewerInstructions",
+        "title": "Reviewer Instructions"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/AreaChairInstructions",
+        "title": "Area Chair Instructions"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/SeniorAreaChairInstructions",
+        "title": "Senior Area Chair Instructions"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/ResearchEthics",
+        "title": "Research Ethics"
+      },
+      {
+        "url": "https://icml.cc/Register2",
+        "title": "Register"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/VisaInformation",
+        "title": "Visa Information"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/ChildCare",
+        "title": "Attending with Children"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/AtTheConference",
+        "title": "At the Conference"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/Hotels",
+        "title": "Hotel"
+      },
+      {
+        "url": "https://icml.cc/Conferences/2027/FinancialAid",
+        "title": "Volunteer and Financial Aid"
+      },
+      {
+        "url": "https://icml.cc/virtual/2027/index.html",
+        "title": "Conference Site"
+      },
+      {
+        "url": "https://icml.cc/About",
+        "title": "About ICML"
+      },
+      {
+        "url": "https://proceedings.mlr.press",
+        "title": "ICML Proceedings at PMLR"
+      }
+    ],
+    "text": "ICML 2027 Call for Position Papers Skip to yearly menu bar Skip to main content\nMain Navigation\nICML\nHelp/FAQ\nContact ICML\nCreate Profile\nCode of Conduct\nPrivacy Policy\nPress\nJournal To Conference Track\nCareers\nDownloads\nInclusion\nFuture Meetings\nMy Stuff\nLogin\nSelect Year: (2027)\n2027\n2026\n2025\n2024\n2023\n2022\n2021\n2020\n2019\n2018\n2017\n2016\n2015\n2014\n2013\n2012\n2011\n2010\n2009\n2008\n2007\n2006\n2005\n2004\n2002\n1996\nIMLS Archives\nDates\nCalls\nCall for Papers\nCall for Tutorial Nominations\nCall for Position Papers\nCall for Workshops\nCall for Socials and Mentoring\nCall for Tutorials\nCall for Expo Presentations\nOrganization\nOrganizing Committee\nICML Board\nProgram Committee\nAbout ICML\nExhibitors\n2027 Exhibitors\nPortal\nResources\nPoster Instructions\nAuthor Instructions\nPeer Review FAQ\nPeer-review Ethics\nConflict of Interest Definitions\nPolicy for LLM use in Reviewing\nReviewer Instructions\nArea Chair Instructions\nSenior Area Chair Instructions\nResearch Ethics\nAttend\nRegister\nVisa Information\nAttending with Children\nAt the Conference\nHotel\nVolunteer and Financial Aid\nConference Site\nICML 2027 Call for Position Papers\nThe ICML 2027 Call for Position Papers will be posted here soon.\nSuccessful Page Load\nICML uses cookies for essential functions only. We do not sell your personal information. Our Privacy Policy » Accept\nThe ICML Logo above may be used on presentations. Right-click and choose download. It is a vector graphic and may be used at any scale.\nUseful links\nAbout ICML\nICML Proceedings at PMLR\nCode of Conduct\nContact\n1269 Law Street, San Diego CA 92109\nEmail\nICML Proceedings at PMLR",
+    "rows": [
+      [
+        "ICML uses cookies for essential functions only. We do not sell your personal information. Our Privacy Policy »",
+        "Accept"
+      ]
+    ],
+    "row_sections": [
+      "ICML 2027 Call for Position Papers"
+    ],
+    "cache_file": "work/cache/4a1ef4e680e2fdfd20.html"
+  },
+  {
+    "url": "https://iclr.cc/Conferences/2027/Dates",
+    "final_url": "https://iclr.cc/Conferences/2027/Dates",
+    "http_status": 200,
+    "ok": true,
+    "checked_at": "2026-11-06T08:10:46+00:00",
+    "headers": {
+      "content-security-policy": "frame-ancestors 'self'; default-src 'self' iclr.cc *.iclr.cc *.gstatic.com *.cmp.osano.com cmp.osano.com px.ads.linkedin.com snap.licdn.com *.googleapis.com; frame-src 'self' iclr.cc *.iclr.cc slideslive.com *.braintreegateway.com *.youtube.com *.youtube-nocookie.com *.google.com bytez.com *.vimeo.com vimeo.com youtube.com; upgrade-insecure-requests; media-src 'self' iclr.cc *.iclr.cc *.gstatic.com *.cmp.osano.com cmp.osano.com px.ads.linkedin.com snap.licdn.com *.googleapis.com *.stream-io-cdn.com blob:; worker-src 'self' blob: data:; img-src 'self' * blob: data:; script-src 'self' 'nonce-d1URWlJ2roesuzQYnteVoQ==' iclr.cc *.iclr.cc *.iclr.cc:5173 *.iclr.cc:5174 js.braintreegateway.com cdn.jsdelivr.net code.jquery.com cdnjs.cloudflare.com www.gstatic.com d3js.org *.bootstrapcdn.com slideslive.com *.slideslive.com *.googleapis.com *.googletagmanager.com *.google-analytics.com kit.fontawesome.com *.fontawesome.com ieee.org *.google.com cmp.osano.com *.cmp.osano.com snap.licdn.com *.algolia.net *.algolianet.com; font-src 'self' www.gstatic.com fonts.gstatic.com cdnjs.cloudflare.com *.fontawesome.com cdn.jsdelivr.net data:; base-uri 'self'; connect-src 'self' iclr.cc wss://vite.iclr.cc *.iclr.cc *.fontawesome.com cdn.jsdelivr.net slideslive.com *.sandbox.braintree-api.com *.braintreegateway.com *.braintree-api.com *.api.osano.com cmp.osano.com wss://chat.stream-io-api.com chat.stream-io-api.com *.stream-io-api.com px.ads.linkedin.com snap.licdn.com firestore.googleapis.com *.googleapis.com *.algolianet.com *.algolia.net *.google-analytics.com *.analytics.google.com *.googletagmanager.com www.google.com; form-action 'self' atconf://* iclr://* icml://* neurips://* colm://*; style-src 'self' 'unsafe-inline' cdnjs.cloudflare.com cdn.jsdelivr.net *.googleapis.com cdn.jsdelivr.net/npm/bootstrap* *.bootstrapcdn.com *.fontawesome.com ieee.org *.braintreegateway.com *.ieee.org snap.licdn.com data:; report-uri /csp-violation-report/",
+      "content-type": "text/html; charset=utf-8",
+      "x-frame-options": "SAMEORIGIN"
+    },
+    "sha256": "9e2ce1a7be2f44e8538b5ae2f1f0624c1377315f6270967350cb6c5ca1294192",
+    "bytes": 58750,
+    "error": null,
+    "links": [
+      {
+        "url": "https://iclr.cc/Conferences/2027/Dates",
+        "title": "Skip to yearly menu bar"
+      },
+      {
+        "url": "https://iclr.cc/",
+        "title": ""
+      },
+      {
+        "url": "https://iclr.cc/FAQ",
+        "title": "Help/FAQ"
+      },
+      {
+        "url": "https://iclr.cc/Help/Contact",
+        "title": "Contact ICLR"
+      },
+      {
+        "url": "https://iclr.cc/Profile/create",
+        "title": "Create Profile"
+      },
+      {
+        "url": "https://iclr.cc/public/CodeOfConduct",
+        "title": "Code of Conduct"
+      },
+      {
+        "url": "https://iclr.cc/public/JournalToConference",
+        "title": "Journal To Conference Track"
+      },
+      {
+        "url": "https://iclr.cc/public/DiversityInclusion",
+        "title": "Diversity & Inclusion"
+      },
+      {
+        "url": "https://openreview.net/group?id=ICLR.cc",
+        "title": "Proceedings at OpenReview"
+      },
+      {
+        "url": "https://iclr.cc/Conferences/FutureMeetings",
+        "title": "Future Meetings"
+      },
+      {
+        "url": "https://iclr.cc/Conferences/2025/Press",
+        "title": "Press"
+      },
+      {
+        "url": "https://iclr.cc/Sponsors/sponsorinfo",
+        "title": "Exhibitor Information"
+      },
+      {
+        "url": "https://blog.iclr.cc/",
+        "title": "ICLR Blog"
+      },
+      {
+        "url": "https://twitter.com/iclr_conf?ref_src=twsrc%5Etfw",
+        "title": "ICLR Twitter"
+      },
+      {
+        "url": "https://iclr.cc/About",
+        "title": "About ICLR"
+      },
+      {
+        "url": "https://iclr.cc/Downloads",
+        "title": "Downloads"
+      },
+      {
+        "url": "https://iclr.cc/public/PrivacyPolicy",
+        "title": "Privacy Policy"
+      },
+      {
+        "url": "https://iclr.cc/resetpassword",
+        "title": "Reset Password"
+      },
+      {
+        "url": "https://iclr.cc/MyStuff",
+        "title": "My Stuff"
+      },
+      {
+        "url": "https://iclr.cc/accounts/login?nextp=/Conferences/2027/ReviewerGuidelines ",
+        "title": "Login"
+      },
+      {
+        "url": "https://iclr.cc/Conferences/2027/index.html",
+        "title": "2027"
+      },
+      {
+        "url": "https://iclr.cc/Conferences/2026",
+        "title": "2026"
+      },
+      {
+        "url": "https://iclr.cc/Conferences/2025",
+        "title": "2025"
+      },
+      {
+        "url": "https://iclr.cc/Conferences/2024",
+        "title": "2024"
+      },
+      {
+        "url": "https://iclr.cc/Conferences/2023",
+        "title": "2023"
+      },
+      {
+        "url": "https://iclr.cc/Conferences/2022",
+        "title": "2022"
+      },
+      {
+        "url": "https://iclr.cc/Conferences/2021",
+        "title": "2021"
+      },
+      {
+        "url": "https://iclr.cc/Conferences/2020",
+        "title": "2020"
+      },
+      {
+        "url": "https://iclr.cc/Conferences/2019",
+        "title": "2019"
+      },
+      {
+        "url": "https://iclr.cc/Conferences/2018",
+        "title": "2018"
+      },
+      {
+        "url": "https://iclr.cc/archive/www/2017.html",
+        "title": "2017"
+      },
+      {
+        "url": "https://iclr.cc/archive/www/2016.html",
+        "title": "2016"
+      },
+      {
+        "url": "https://iclr.cc/archive/www/2015.html",
+        "title": "2015"
+      },
+      {
+        "url": "https://iclr.cc/archive/2014/",
+        "title": "2014"
+      },
+      {
+        "url": "https://iclr.cc/archive/2013/",
+        "title": "2013"
+      },
+      {
+        "url": "https://iclr.cc/Conferences/2027/CallForPapers",
+        "title": "Call for Papers"
+      },
+      {
+        "url": "https://iclr.cc/Conferences/2027/CallForWorkshops",
+        "title": "Call for Workshops"
+      },
+      {
+        "url": "https://iclr.cc/Conferences/2027/WorkshopGuidelines",
+        "title": "Workshop Proposal Guide"
+      },
+      {
+        "url": "https://iclr.cc/Conferences/2027/CallForBlogPosts",
+        "title": "Call For Blog Posts"
+      },
+      {
+        "url": "https://iclr.cc/Conferences/2027/AuthorGuidelines",
+        "title": "Author Guide"
+      },
+      {
+        "url": "https://iclr.cc/Conferences/2027/AreaChairGuidelines",
+        "title": "Area Chair Guide"
+      },
+      {
+        "url": "https://iclr.cc/Conferences/2027/SeniorAreaChairGuidelines",
+        "title": "Senior Area Chair Guide"
+      },
+      {
+        "url": "https://iclr.cc/Conferences/2027/ReviewerGuidelines",
+        "title": "Reviewer Guide"
+      },
+      {
+        "url": "https://iclr.cc/Conferences/2027/AIPolicyForReviewers",
+        "title": "AI Policy for Reviewers"
+      },
+      {
+        "url": "https://iclr.cc/Conferences/2027/AIPolicyForAuthors",
+        "title": "AI Policy for Authors"
+      },
+      {
+        "url": "https://iclr.cc/Conferences/2027/Board",
+        "title": "Board"
+      },
+      {
+        "url": "https://iclr.cc/set_timezone?nextp=/Conferences/2027/Dates",
+        "title": "Conference local time zone"
+      },
+      {
+        "url": "https://iclr.cc/Register2",
+        "title": "Registration Open"
+      },
+      {
+        "url": "https://iclr.cc/sponsors/apply",
+        "title": "Sponsor Portal Open"
+      }
+    ],
+    "text": "2027 Dates and Deadlines Skip to yearly menu bar Skip to main content\nMain Navigation\nICLR\nHelp/FAQ\nContact ICLR\nCreate Profile\nCode of Conduct\nJournal To Conference Track\nDiversity & Inclusion\nProceedings at OpenReview\nFuture Meetings\nPress\nExhibitor Information\nICLR Blog\nICLR Twitter\nAbout ICLR\nDownloads\nPrivacy Policy\nReset Password\nMy Stuff\nLogin\nSelect Year: (2027)\n2027\n2026\n2025\n2024\n2023\n2022\n2021\n2020\n2019\n2018\n2017\n2016\n2015\n2014\n2013\nDates\nCalls\nCall for Papers\nCall for Workshops\nWorkshop Proposal Guide\nCall For Blog Posts\nGuides\nAuthor Guide\nArea Chair Guide\nSenior Area Chair Guide\nReviewer Guide\nAI Policy for Reviewers\nAI Policy for Authors\nOrganization\nBoard\nICLR 2027 Meeting Dates\nThe Fifteenth annual conference is held (location and dates to be announced) .\nMain Conference April 26 - 28\nWorkshops April 29 - 30\nYour time zone is: Conference local time zone\nImportant Dates and Deadlines\nName Date (America/Los_Angeles) Countdown\nCareers Site Opens Dec 23 '26 05:00 AM PST\nRegistration Open Dec 23 '26 10:00 AM PST\nSponsorApplicationClose Apr 19 '27 10:55 AM PDT\nSponsorInsuranceDeadline Apr 19 '27 10:56 AM PDT\nCareers Site Posting Deadline Apr 23 '27 02:00 PM PDT\nCareers Site Closes May 26 '27 12:00 AM PDT\nDates and Deadlines\nPaper Submissions\nAbstract Deadline Sep 18 '26 (Anywhere on Earth)\nPaper Deadline Sep 25 '26 (Anywhere on Earth)\nReviews Released Nov 05 '26\nAuthor- Reviewer Discussion Begins Nov 05 '26\nAuthor- Reviewer Discussion Ends Nov 18 '26\nReviewer- A C Discussion and Meta-reviewing Begins Nov 19 '26\nReviewer- A C Discussion and Meta-reviewing Ends Dec 16 '26\nFinal Decisions Dec 16 '26\nSponsors\nSponsor Portal Open Nov 06 '26 09:00 PM UTC\nSuccessful Page Load\nICLR uses cookies for essential functions only. We do not sell your personal information. Our Privacy Policy » Accept\nThe ICLR Logo above may be used on presentations. Right-click and choose download. It is a vector graphic and may be used at any scale.\nUseful links\nAbout ICLR\nSponsor / Exhibitor Information\nPress\nContact\n2710 E Corridor Dr, Appleton WI 54913\nEmail\nPhone: +1-920-268-4789\nICLR Proceedings at OpenReview",
+    "rows": [
+      [
+        "Main Conference",
+        "April 26 - 28"
+      ],
+      [
+        "Workshops",
+        "April 29 - 30"
+      ],
+      [
+        "",
+        "Name",
+        "Date (America/Los_Angeles)",
+        "Countdown",
+        ""
+      ],
+      [
+        "",
+        "Careers Site Opens",
+        "Dec 23 '26 05:00 AM PST",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Registration Open",
+        "Dec 23 '26 10:00 AM PST",
+        "",
+        ""
+      ],
+      [
+        "",
+        "SponsorApplicationClose",
+        "Apr 19 '27 10:55 AM PDT",
+        "",
+        ""
+      ],
+      [
+        "",
+        "SponsorInsuranceDeadline",
+        "Apr 19 '27 10:56 AM PDT",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Careers Site Posting Deadline",
+        "Apr 23 '27 02:00 PM PDT",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Careers Site Closes",
+        "May 26 '27 12:00 AM PDT",
+        "",
+        ""
+      ],
+      [
+        "Paper Submissions"
+      ],
+      [
+        "",
+        "Abstract Deadline",
+        "Sep 18 '26 (Anywhere on Earth)",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Paper Deadline",
+        "Sep 25 '26 (Anywhere on Earth)",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Reviews Released",
+        "Nov 05 '26",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Author- Reviewer Discussion Begins",
+        "Nov 05 '26",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Author- Reviewer Discussion Ends",
+        "Nov 18 '26",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Reviewer- A C Discussion and Meta-reviewing Begins",
+        "Nov 19 '26",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Reviewer- A C Discussion and Meta-reviewing Ends",
+        "Dec 16 '26",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Final Decisions",
+        "Dec 16 '26",
+        "",
+        ""
+      ],
+      [
+        "Sponsors"
+      ],
+      [
+        "",
+        "Sponsor Portal Open",
+        "Nov 06 '26 09:00 PM UTC",
+        "",
+        ""
+      ],
+      [
+        "ICLR uses cookies for essential functions only. We do not sell your personal information. Our Privacy Policy »",
+        "Accept"
+      ]
+    ],
+    "row_sections": [
+      "ICLR 2027 Meeting Dates",
+      "ICLR 2027 Meeting Dates",
+      "Important Dates and Deadlines",
+      "Important Dates and Deadlines",
+      "Important Dates and Deadlines",
+      "Important Dates and Deadlines",
+      "Important Dates and Deadlines",
+      "Important Dates and Deadlines",
+      "Important Dates and Deadlines",
+      "Dates and Deadlines",
+      "Dates and Deadlines",
+      "Dates and Deadlines",
+      "Dates and Deadlines",
+      "Dates and Deadlines",
+      "Dates and Deadlines",
+      "Dates and Deadlines",
+      "Dates and Deadlines",
+      "Dates and Deadlines",
+      "Dates and Deadlines",
+      "Dates and Deadlines",
+      "Dates and Deadlines"
+    ],
+    "cache_file": "work/cache/764c015e6f662491b7.html"
+  },
+  {
+    "url": "https://www2027.thewebconf.org/important-dates/",
+    "final_url": "https://www2027.thewebconf.org/important-dates/",
+    "http_status": 200,
+    "ok": true,
+    "checked_at": "2026-11-06T08:10:46+00:00",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8"
+    },
+    "sha256": "a38c5cfc0fcaa535571eb353235dbb1c78f6a9f84706ae058509b44be66f28a8",
+    "bytes": 107119,
+    "error": null,
+    "links": [
+      {
+        "url": "https://www2027.thewebconf.org/important-dates/",
+        "title": "Skip to content"
+      },
+      {
+        "url": "https://www2027.thewebconf.org/",
+        "title": ""
+      },
+      {
+        "url": "https://www2027.thewebconf.org/about/",
+        "title": "About"
+      },
+      {
+        "url": "https://www2027.thewebconf.org/programme/",
+        "title": "Programme"
+      },
+      {
+        "url": "https://www2027.thewebconf.org/scientific-committee/",
+        "title": "Organisation"
+      },
+      {
+        "url": "https://www2027.thewebconf.org/organising-committee/",
+        "title": "Organising Committee"
+      },
+      {
+        "url": "https://www2027.thewebconf.org/research-track-chairs/",
+        "title": "Research Track Chairs"
+      },
+      {
+        "url": "https://www2027.thewebconf.org/calls/",
+        "title": "Calls"
+      },
+      {
+        "url": "https://www2027.thewebconf.org/research-track-papers/",
+        "title": "Research Track Papers"
+      },
+      {
+        "url": "https://www2027.thewebconf.org/tutorials/",
+        "title": "Tutorials"
+      },
+      {
+        "url": "https://www2027.thewebconf.org/workshops/",
+        "title": "Workshops"
+      },
+      {
+        "url": "https://www2027.thewebconf.org/demos/",
+        "title": "Demos"
+      },
+      {
+        "url": "https://www2027.thewebconf.org/seoul-test-of-time-award/",
+        "title": "Seoul Test of Time Award"
+      },
+      {
+        "url": "https://www2027.thewebconf.org/call-for-industry-submissions/",
+        "title": "Industry Paper"
+      },
+      {
+        "url": "https://www2027.thewebconf.org/industry-showcase/",
+        "title": "Industry Showcase"
+      },
+      {
+        "url": "https://www.w4a.info/2027/",
+        "title": "Web4All"
+      },
+      {
+        "url": "https://www2027.thewebconf.org/phd-symposium/",
+        "title": "PhD Symposium"
+      },
+      {
+        "url": "https://www2027.thewebconf.org/resource-submissions/",
+        "title": "Resource Submissions"
+      },
+      {
+        "url": "https://www2027.thewebconf.org/sponsors/",
+        "title": "Sponsors"
+      },
+      {
+        "url": "https://www2027.thewebconf.org/attending/",
+        "title": "Attending"
+      },
+      {
+        "url": "https://www2027.thewebconf.org/attending/396-2/",
+        "title": "Venues"
+      },
+      {
+        "url": "https://www2027.thewebconf.org/dublin/",
+        "title": "Dublin"
+      },
+      {
+        "url": "https://www2027.thewebconf.org/contact/",
+        "title": "Contact"
+      },
+      {
+        "url": "https://time.is/Anywhere_on_Earth",
+        "title": "Anywhere on Earth (AoE)"
+      },
+      {
+        "url": "https://www2027.thewebconf.org/privacy-policy/",
+        "title": "Privacy Policy"
+      },
+      {
+        "url": "https://www.acm.org/code-of-ethics",
+        "title": "ACM Code of Ethics"
+      },
+      {
+        "url": "https://www.acm.org/about-acm/policy-against-harassment",
+        "title": "ACM Policy Against Harassment"
+      },
+      {
+        "url": "https://www.facebook.com/TheWebConf",
+        "title": "Facebook"
+      },
+      {
+        "url": "https://www.x.com/TheWebConf",
+        "title": "Twitter"
+      },
+      {
+        "url": "https://www.linkedin.com/showcase/the-web-conference/",
+        "title": "LinkedIn"
+      }
+    ],
+    "text": "Important Dates | ACM Web 2027 Skip to content\nAbout\nImportant Dates\nProgramme\nOrganisation\nOrganising Committee\nScientific Committee\nResearch Track Chairs\nCalls\nResearch Track Papers\nTutorials\nWorkshops\nDemos\nSeoul Test of Time Award\nIndustry\nIndustry Paper\nIndustry Showcase\nWeb4All\nPhD Symposium\nResource Submissions\nSponsors\nAttending\nVenues\nDublin\nContact\nAll deadlines are 11:59 PM Anywhere on Earth (AoE) unless otherwise specified\nResearch & Industry Track Papers\nAbstract Submission 18 October 2026\nPaper Submission 25 October 2026\nResult Release 15 December 2026\nRebuttal Period 15-20 December 2026\nNotification 04 January 2027\nFinal Version Deadline 31 January 2027\nShort Papers\nAbstract Submission 09 November 2026\nPaper Submission 16 November 2026\nNotification 04 January 2027\nFinal Version Deadline 31 January 2027\nDemo Papers\nPaper Submission 16 November 2026\nNotification 04 January 2027\nFinal Version Deadline 31 January 2027\nWorkshop Proposals & Papers\nProposal Submission 28 September 2026\nProposal Notification 12 October 2026\nAccepted Workshop Paper Submission 04 January 2027\nAccepted Workshop Paper Notification 01 February 2027\nFinal Version Deadline 16 February 2027\nTutorials\nProposal Submission 04 January 2027 (Extended)\nProposal Notification 25 January 2027\nFinal Version Deadline 16 February 2027\nWeb4All\nFull Submission TBA\nAccessibility Challenge Submission TBA\nDoctoral Consortium Submission TBA\nNotification TBA\n⚠️ Please check https://www.w4a.info/2027/\nSeoul Test of Time Award\nNominations 14 October 2026\nPhD Symposium\nPaper Submission 06 January 2027\nNotification 01 February 2027\nFinal Version Deadline 14 February 2027\nResource Submissions\nPaper Submission 17 December 2026\nReviews Due 13 January 2027\nNotification to Authors 20 January 2027\nCamera Ready 17 February 2027 (Extended)\nIndustry Showcase\nShowcase Submission 07 December 2026\nNotification to Authors 04 January 2027\nAbout\nImportant Dates\nProgramme\nOrganisation\nOrganising Committee\nScientific Committee\nResearch Track Chairs\nCalls\nResearch Track Papers\nTutorials\nWorkshops\nDemos\nSeoul Test of Time Award\nIndustry\nIndustry Paper\nIndustry Showcase\nWeb4All\nPhD Symposium\nResource Submissions\nSponsors\nAttending\nVenues\nDublin\nContact\nPrivacy Policy\nACM Code of Ethics\nACM Policy Against Harassment\nFacebook\nTwitter\nLinkedIn",
+    "rows": [
+      [
+        "Abstract Submission",
+        "18 October 2026"
+      ],
+      [
+        "Paper Submission",
+        "25 October 2026"
+      ],
+      [
+        "Result Release",
+        "15 December 2026"
+      ],
+      [
+        "Rebuttal Period",
+        "15-20 December 2026"
+      ],
+      [
+        "Notification",
+        "04 January 2027"
+      ],
+      [
+        "Final Version Deadline",
+        "31 January 2027"
+      ],
+      [
+        "Abstract Submission",
+        "09 November 2026"
+      ],
+      [
+        "Paper Submission",
+        "16 November 2026"
+      ],
+      [
+        "Notification",
+        "04 January 2027"
+      ],
+      [
+        "Final Version Deadline",
+        "31 January 2027"
+      ],
+      [
+        "Paper Submission",
+        "16 November 2026"
+      ],
+      [
+        "Notification",
+        "04 January 2027"
+      ],
+      [
+        "Final Version Deadline",
+        "31 January 2027"
+      ],
+      [
+        "Proposal Submission",
+        "28 September 2026"
+      ],
+      [
+        "Proposal Notification",
+        "12 October 2026"
+      ],
+      [
+        "Accepted Workshop Paper Submission",
+        "04 January 2027"
+      ],
+      [
+        "Accepted Workshop Paper Notification",
+        "01 February 2027"
+      ],
+      [
+        "Final Version Deadline",
+        "16 February 2027"
+      ],
+      [
+        "Proposal Submission",
+        "04 January 2027 (Extended)"
+      ],
+      [
+        "Proposal Notification",
+        "25 January 2027"
+      ],
+      [
+        "Final Version Deadline",
+        "16 February 2027"
+      ],
+      [
+        "Full Submission",
+        "TBA"
+      ],
+      [
+        "Accessibility Challenge Submission",
+        "TBA"
+      ],
+      [
+        "Doctoral Consortium Submission",
+        "TBA"
+      ],
+      [
+        "Notification",
+        "TBA"
+      ],
+      [
+        "Nominations",
+        "14 October 2026"
+      ],
+      [
+        "Paper Submission",
+        "06 January 2027"
+      ],
+      [
+        "Notification",
+        "01 February 2027"
+      ],
+      [
+        "Final Version Deadline",
+        "14 February 2027"
+      ],
+      [
+        "Paper Submission",
+        "17 December 2026"
+      ],
+      [
+        "Reviews Due",
+        "13 January 2027"
+      ],
+      [
+        "Notification to Authors",
+        "20 January 2027"
+      ],
+      [
+        "Camera Ready",
+        "17 February 2027 (Extended)"
+      ],
+      [
+        "Showcase Submission",
+        "07 December 2026"
+      ],
+      [
+        "Notification to Authors",
+        "04 January 2027"
+      ]
+    ],
+    "row_sections": [
+      "Research & Industry Track Papers",
+      "Research & Industry Track Papers",
+      "Research & Industry Track Papers",
+      "Research & Industry Track Papers",
+      "Research & Industry Track Papers",
+      "Research & Industry Track Papers",
+      "Short Papers",
+      "Short Papers",
+      "Short Papers",
+      "Short Papers",
+      "Demo Papers",
+      "Demo Papers",
+      "Demo Papers",
+      "Workshop Proposals & Papers",
+      "Workshop Proposals & Papers",
+      "Workshop Proposals & Papers",
+      "Workshop Proposals & Papers",
+      "Workshop Proposals & Papers",
+      "Tutorials",
+      "Tutorials",
+      "Tutorials",
+      "Web4All",
+      "Web4All",
+      "Web4All",
+      "Web4All",
+      "Seoul Test of Time Award",
+      "PhD Symposium",
+      "PhD Symposium",
+      "PhD Symposium",
+      "Resource Submissions",
+      "Resource Submissions",
+      "Resource Submissions",
+      "Resource Submissions",
+      "Industry Showcase",
+      "Industry Showcase"
+    ],
+    "cache_file": "work/cache/aa37995234f091b6a6.html"
+  },
+  {
+    "url": "https://kdd2027.kdd.org/datasets-and-benchmarks-track-call-for-papers/",
+    "final_url": "https://kdd2027.kdd.org/datasets-and-benchmarks-track-call-for-papers/",
+    "http_status": 200,
+    "ok": true,
+    "checked_at": "2026-11-06T08:10:44+00:00",
+    "headers": {
+      "cache-control": "public, max-age=0, s-maxage=2592000",
+      "content-type": "text/html; charset=UTF-8",
+      "last-modified": "Fri, 30 Oct 2026 05:03:05 GMT"
+    },
+    "sha256": "9070b3f77e4ea83b81a67fa1b4b2350f4a0a00704287fce2a4004ca5270b2e69",
+    "bytes": 89233,
+    "error": null,
+    "links": [
+      {
+        "url": "https://kdd2027.kdd.org/datasets-and-benchmarks-track-call-for-papers/",
+        "title": "Skip to content"
+      },
+      {
+        "url": "https://kdd2027.kdd.org/",
+        "title": "KDD 2027"
+      },
+      {
+        "url": "https://kdd2027.kdd.org/research-track-call-for-papers/",
+        "title": "Research Track: Call for Papers"
+      },
+      {
+        "url": "https://kdd2027.kdd.org/applied-data-science-ads-track-call-for-papers/",
+        "title": "Applied Data Science (ADS) Track: Call for Papers"
+      },
+      {
+        "url": "https://kdd2027.kdd.org/ai4sciences-track-call-for-papers/",
+        "title": "AI for Sciences Track: Call for Papers"
+      },
+      {
+        "url": "https://kdd2027.kdd.org/acm-kdd-2027-organizing-committee/",
+        "title": "Organizing Commitee"
+      },
+      {
+        "url": "https://kdd2027.kdd.org/frequently-asked-questions/",
+        "title": "FAQ"
+      },
+      {
+        "url": "https://time.is/Anywhere_on_Earth",
+        "title": "Anywhere on Earth (AoE)"
+      },
+      {
+        "url": "https://docs.openreview.net/getting-started/creating-an-openreview-profile",
+        "title": "how to create"
+      },
+      {
+        "url": "https://openreview.net/group?id=KDD.org/2027/Datasets_and_Benchmarks_Track_Cycle_1",
+        "title": "KDD 2027 Datasets and Benchmarks Track (Cycle 1) | OpenReview"
+      },
+      {
+        "url": "https://www.acm.org/publications/policies/new-acm-policy-on-authorship",
+        "title": "authorship policy"
+      },
+      {
+        "url": "https://www.acm.org/publications/policies/frequently-asked-questions",
+        "title": "use of generative AI tools"
+      },
+      {
+        "url": "https://www.acm.org/publications/proceedings-template",
+        "title": "ACM template and format"
+      },
+      {
+        "url": "https://www.overleaf.com/latex/templates/association-for-computing-machinery-acm-sig-proceedings-template/bmvfhcdnxfty",
+        "title": "available"
+      },
+      {
+        "url": "https://www.acm.org/publications/policies/plagiarism-overview",
+        "title": "policy against plagiarism, misrepresentation, and falsification"
+      },
+      {
+        "url": "https://www.acm.org/publications/policies/toc",
+        "title": "ACM Publications Policies"
+      },
+      {
+        "url": "https://www.acm.org/publications/policies/research-involving-human-participants-and-subjects",
+        "title": "ACM’s Publications Policy on Research Involving Human Participants and Subjects"
+      },
+      {
+        "url": "https://www.acm.org/special-interest-groups/volunteer-resources/acm-conflict-of-interest-policy",
+        "title": "ACM’s Conflict of Interest Policy"
+      },
+      {
+        "url": "https://www.acm.org/about-acm/acm-code-of-ethics-and-professional-conduct",
+        "title": "ACM’s Code of Ethics and Professional Conduct"
+      },
+      {
+        "url": "https://www.acm.org/publications/policies/copyright-policy",
+        "title": "here"
+      },
+      {
+        "url": "https://kdd2025.kdd.org/call-for-artifact-badging/",
+        "title": "apply for this badge"
+      },
+      {
+        "url": "https://libraries.acm.org/acmopen/open-participants",
+        "title": "participating institutions"
+      },
+      {
+        "url": "https://www.acm.org/publications/policies/policy-on-open-access-apc-waivers-and-discounts",
+        "title": "APC Waivers and Discounts Policy"
+      }
+    ],
+    "text": "Datasets and Benchmarks Track: Call for Papers – KDD 2027 Skip to content KDD 2027\nKDD 2027 | San Jose\nCalls\nResearch Track: Call for Papers\nApplied Data Science (ADS) Track: Call for Papers\nDatasets and Benchmarks Track: Call for Papers\nAI for Sciences Track: Call for Papers\nProgram\nAttending\nRegistration\nHotel Information\nKDD Cup\nSponsors\nOrganizers\nOrganizing Commitee\nFAQ\nCalls\nResearch Track: Call for Papers\nApplied Data Science (ADS) Track: Call for Papers\nDatasets and Benchmarks Track: Call for Papers\nAI for Sciences Track: Call for Papers\nProgram\nAttending\nRegistration\nHotel Information\nKDD Cup\nSponsors\nOrganizers\nOrganizing Commitee\nFAQ\nDatasets and Benchmarks Track: Call for Papers\nDatasets and Benchmarks Track: Call for Papers\nKDD is the premier Data Science and AI conference, hosting a dedicated track on Datasets & Benchmarks. The conference will take place from <INSERT DATES>, in San Jose, California. KDD has two submission cycles per year. This call details the CFP for the first cycle.\nA paper should be submitted to only one of the three KDD tracks (the other two being the Research track and the Applied Data Science track). The important dates for the KDD 2027 First Cycle are:\nAbstract Deadline: July 19, 2026\nPaper Deadline: July 26, 2026\nAuthor Rebuttal Period: September 29-October 13, 2026\nNotification: November 14, 2026\nAll deadlines are end-of-day in the Anywhere on Earth (AoE) time zone.\nSubmission Site\nWe will use OpenReview to manage the submissions and reviewing. Submissions will not be made public on OpenReview during the reviewing period.\nAll listed authors must have an up-to-date OpenReview profile. Here is information on how to create an OpenReview profile. Note OpenReview’s moderation policy for newly created profiles:\nNew profiles created without an institutional email will go through a moderation process that can take up to two weeks. Please take this into account and start the process of creating your account early – the paper deadline will not be extended if your account creation was delayed.\nNew profiles created with an institutional email will be activated automatically.\nThe OpenReview profile will be used to handle conflict of interest and paper matching. An incomplete OpenReview profile is sufficient ground for desk rejection.\nTo be considered complete, each author profile must be properly attributed with the following mandatory fields: current and past institutional affiliation (going back at least 5 years), homepage, DBLP (if there is prior publication), ORCID, Advisors and Recent Publications (if any). In addition to that, other fields such as Google Scholar, LinkedIn, Semantic Scholar, Advisees and Other Relations should be entered wherever applicable.\nAbstracts and papers can be submitted through OpenReview at this link: KDD 2027 Datasets and Benchmarks Track (Cycle 1) | OpenReview\nScope\nThe Datasets and Benchmarks Track is dedicated to fostering the development, sharing, and evaluation of datasets and benchmarks that are valuable for the KDD community. We seek contributions that introduce novel datasets, propose new benchmarks, or offer tools and methodologies for dataset creation, curation, and evaluation. The track supports open science by encouraging the submission of open-source libraries and tools that accelerate research in data science and machine learning.\nEvaluation Criteria\nSubmissions will be reviewed with the same rigor as in the other two tracks of the KDD conference, but the review process will be tailored to the specific needs and challenges of datasets and benchmarks. The key evaluation criteria include:\nAccessibility: Datasets should be easily accessible to the research community without requiring personal requests. Any associated code or tools must be open source and well-documented.\nQuality and Documentation: Clear, detailed descriptions of how data was collected, curated, and organized are required. Documentation should include metadata, data collection methods, and any preprocessing steps.\nImpact: The datasets and benchmarks should demonstrate potential to advance research by addressing gaps, enabling new studies, or enhancing reproducibility and generalizability. Submissions should clearly outline how they can influence future work and contribute significantly to the relevant field.\nEthics and Fairness: If applicable, submissions must address pertinent ethical considerations, including data privacy, consent, bias, and potential misuse.\nWe welcome submissions in the following categories:\nNew Datasets: Original datasets or thoughtfully designed (collections of) datasets based on previously available data, to fill critical gaps, address real-world challenges, or offer unique characteristics that push the boundaries of data science and machine learning research. Original datasets should ideally come with some empirical evaluation results proving the value of the data. Collections of previously available data should only be submitted if they provide bona fide new value, which is not attainable by using the original data (e.g., the data comes with new human annotations).\nBenchmarks and Benchmarking Tools: New benchmarks, including evaluation methodologies or frameworks, which provide standardized ways to assess model performance on various tasks. Tools for benchmarking model performance across different datasets or domains.\nData Generators and Environments: Tools, libraries, or platforms that facilitate the creation of synthetic data or offer new environments for training machine learning models. Synthetic data must be accompanied with a quantification and a discussion of its representativeness, in addition to proving its utility.\nAdvanced Data Collection and Curation Practices: Techniques or methodologies that enhance data collection, organization, and curation.\nResponsible Dataset Development: Frameworks or methodologies for auditing datasets, identifying significant biases, and developing datasets responsibly.\nSubmission Guidelines\nSubmission Deadlines. The submission deadlines are strict and no extensions, regardless of circumstances, will be allowed. Placeholder or dummy abstracts are forbidden, and are grounds for desk rejection of the submission.\nAuthorship. The ACM has an authorship policy stating who can be considered an author in a submission as well as guidance on the use of generative AI tools . Every person named as the author of a paper must have contributed substantially to the work described in the paper and/or to the writing of the paper and must take responsibility for the entire content of a paper. Any use of generative AI tools must be disclosed and elaborated in the submission form.\nMaximum authorship. In the Datasets & Benchmark Track, the number of submissions allowed per author is limited to a maximum of two per cycle. If more than two papers are submitted with the same person listed as an author, the additional papers submitted after the first two (by submission id) will be desk-rejected.\nAuthorship changes. The full list of author names, including the ordering, must be finalized by submission deadline . There cannot be any addition, removal, or reordering of authors after the submission deadline under any circumstances. The only changes allowed are the correction of spelling mistakes or new affiliation.\nAnonymity. The review process for the Datasets & Benchmarks Track will be single-blind . Author names and affiliations should be listed.\nFormatting Requirements. Submissions must be in English, in double-column format, and must adhere to the ACM template and format (also available in Overleaf). The recommended setting for LaTeX is:\n\\documentclass[sigconf,review]{acmart}\nSubmissions must be a single PDF file: 8 (eight) content pages as main paper, followed by references and an optional Appendix that has no page limits. The Appendix can contain details on reproducibility, proofs, pseudo-code, etc. The first 8 pages should be self-contained , since reviewers are not required to read past that. Note that different limits will apply to camera-ready (see below).\nOriginality and Concurrent Submissions. Submissions must present original work—this means that papers under review at or published in / accepted to any peer-reviewed conference or journal with published proceedings cannot be submitted. Submissions that have been previously presented orally, as posters or abstracts-only, or in non-archival venues with no formal proceedings, including workshops or PhD symposia without proceedings, are allowed. The ACM has a strict policy against plagiarism, misrepresentation, and falsification that applies to all publications.\nResubmission. Papers rejected in the last cycle of KDD D&B track, are not eligible for submission.\nServing as Reviewer. To ensure that all papers receive a sufficient number of high quality reviewers, there is a requirement for authors to contribute to reviewing.\nEvery submission must nominate at least one author who is a qualified reviewer (i.e., authors with at least three papers in KDD or other related conferences). Only if no qualified reviewer exists in the author list, the submission should nominate the best-qualified author for consideration by the PC chairs.\nAny author listed on two or more papers may be automatically “drafted” (signed up) as a reviewer unless they are already serving as a reviewer, AC, or SAC in any of the three KDD tracks.\nSubmitting a paper to KDD constitutes an acceptance of the above requirements to serve as a reviewer, and a commitment to carry out the regular reviewing load responsibly. Failure to provide a qualified reviewer when one exists in the author list, or failure to carry out the assigned reviewing duty properly, is grounds for desk rejection of all the submissions co-authored by that individual.\nEthical Use of Data and Informed Consent. Authors are encouraged to include a section on the ethical use of data and/or informed consent of research subjects in their paper, when appropriate. You and your co-authors are subject to all ACM Publications Policies , including ACM’s Publications Policy on Research Involving Human Participants and Subjects . Please ensure all authors are familiar with these policies.\nPlease consult the regulations of your institution(s) indicating when a review by an Institutional Ethics Review Board (IRB) is needed. Note that submitting your research for approval by such may not always be sufficient. Even if such research has been approved by your IRB, the program committee might raise additional concerns about the ethical implications of the work and include these concerns in its review.\nSubmissions that do not follow these guidelines or do not view or print properly, will be desk-rejected.\nReviewing Process\nReviewing. Each submission will receive at least three independent reviews, overseen by an Area Chair (AC).\nAny use of generative AI tools during the reviewing process must be disclosed in the review form. In particular, verbatim uploading of any passage from the paper being reviewed to any generative AI tool is forbidden.\nRebuttal. Authors will have the chance (but no obligation) to provide a response to each review during the rebuttal period. The ACs will consider the authors’ response to the points raised by the reviewers, as well as discussion among reviewers, to inform acceptance decisions.\nWithdrawal. Authors may use the withdrawal button on OpenReview up until the end of the rebuttal period. Beyond that, any request to withdraw must be made to the PC Chairs in writing, and approval for late withdrawal is at the discretion of PC Chairs. If withdrawal is made after reviews have been revealed to authors, the paper will face a 12-month waiting period before it could be submitted to KDD again.\nDecision. A range of factors including technical merit, originality, potential impact, quality of execution, quality of presentation, related work, reproducibility of results, and ethics, will be used by the ACs to make a recommendation. The PC Chairs will make the final decisions.\nTransparency. By submitting paper(s) to KDD 2027, the authors agree that the original submission, reviews, meta-reviews, and discussions will be made public in OpenReview for all accepted papers.\nConflict of Interest (COI) Policy\nAll authors and reviewers must declare conflicts of interest in OpenReview. A domain conflict (entered in Education & Career History) must be declared for employment at the same institution or company, regardless of geography/location, currently or in the last 12 months. A personal conflict should be declared when the following associations exist:\ncandidate for employment at the same institution or company\nco-author on book/paper or co-PI on a funded grant/research proposal in the last 24 months\nactive collaborator\nfamily relationship or close personal relationship\ngraduate advisee/advisor relationship, regardless of time elapsed since graduation\ndeep personal animosity\nIn general, we expect authors, PC, the organizing committee, and other volunteers to adhere to ACM’s Conflict of Interest Policy as well as the ACM’s Code of Ethics and Professional Conduct .\nAny transgression that falls short of ethical standards will be investigated and may face disciplinary actions. Such transgressions include, but are not limited to, falsification, dual submission, collusion, pressuring any member of the program committee. Convicted misconduct may result in a 3-year ban from SIGKDD events for all the authors.\nBy submitting a paper to KDD, authors give consent to the SIGKDD to process and share their submission and other relevant data pertaining to the submission such as authors’ names, affiliations, and email addresses to related conference organizations. This is necessary to help the PC chairs assess the submission and watch for possible CFP violations. Any and all data will be processed by only the respective Program Chairs and the Ethics Committee Members.\nPublication and Presentation Policies\nPublication. All accepted papers will be allowed the same maximum page length in the proceedings (12 pages, of which up to 9 are content pages), which will be published by ACM and will be accessible via the ACM Digital Library. That is, while we allow one more content page for accepted papers to incorporate reviewer feedback and enhance the quality of their papers, we limit the references and Appendix (combined) to only 3 pages. Accepted papers will require a further revision to meet the requirements of the camera-ready format required by ACM. Camera-ready versions of accepted papers can and should include all information to identify the authors, and should acknowledge any funding received that directly supported the presented research. The rights retained by authors who transfer copyright to ACM can be found here .\nReproducibility. In their submission, authors may refer to a GitHub repository. Though not strictly required, it is highly recommended. After the submission deadline, there will be no further opportunity to share this with reviewers during the review process, as rebuttals and discussions will not allow hyperlinks.\nUpon acceptance, authors are required to make their code and data publicly available. We are promoting the use of the “Artifacts Available” badge in ACM Digital Library. If you release any code, dataset, or similar artifact to accompany your paper, and host it in a publicly available, archival repository for research artifacts that provides a Document Object Identifier (DOI), you are welcome to apply for this badge .\nThere will be two rounds of applications for the badge:\nUpon submission, authors can pledge that they will make their artifacts available upon publication. This pledge will be revealed to reviewers, who may consider this commitment positively. An accepted paper that later reneges on its pledge may have its acceptance retracted.\nUpon acceptance, authors who have not made such a pledge during submission, would still be welcome to apply for this badge during the camera-ready preparations.\nAn artifact evaluation committee will check the artifacts of all accepted papers for availability and relatedness to the paper after the acceptance notification.\nRegistration. To be included in the proceedings, every accepted paper must be covered by a distinct conference registration, e.g., two multi-authored papers require two registrations, even if they have overlapping authors. This registration must be Full Conference (5-day) registration, at the standard (non-student) in-person rate, payment of which must be completed by the specified deadline. This registration requirement applies universally, regardless of attendance or presentation mode.\nPresentation. Every accepted paper must be presented at the conference. Only a portion of accepted papers will be selected to present orally at the conference. No-show papers may be withdrawn from the conference program (and proceedings where it applies).\nOfficial Publication Date. The official publication date is the date the proceedings are made available in the ACM Digital Library. This date for KDD 2027 will be confirmed at a later stage. The official publication date affects the deadline for any patent filings related to published work.\nImportant update on ACM’s open access publishing model for 2027 ACM Conferences!\nAll ACM publications, including those from ACM-sponsored conferences, are 100% Open Access. Authors have two primary options for publishing Open Access articles with ACM: the ACM Open institutional model or by paying Article Processing Charges (APCs). With approximately 3,000 institutions already part of ACM Open, the majority of ACM-sponsored conference papers will not require APCs from authors or conferences (currently, around 76%).\nAuthors from institutions not participating in ACM Open will need to pay an APC to publish their papers, unless they qualify for a financial or discretionary waiver. To find out whether an APC applies to your article, please consult the list of participating institutions in ACM Open and review the APC Waivers and Discounts Policy . Please keep in mind that waivers are rare and are granted based on specific criteria set by ACM.\nTo support authors and institutions as they continue to adapt to ACM’s Open Access publishing model, the ACM Council has approved subsidized APC rates for calendar year 2027, allowing more time for institutions to join ACM Open. The subsidy will offer:\n$500 APC for ACM/SIG members\n$750 APC for non-members\nThis represents a 29% discount off current APC list pricing, funded directly by ACM. Authors are encouraged to help advocate for their institutions to join ACM Open during this transition period.\nThis temporary subsidized pricing will apply to all conferences scheduled for 2027.\nProgram Committee Co-Chairs\nEmail: KDD27-benchmark-chairs@acm.org\nYan Liu (USC)\nSayan Ranu (Indian Institute of Technology Delhi)\nEvgeniy Gabrilovich (Microsoft)\nKDD 2027 | San Jose, California\nKDD 2027 | San Jose\nAll rights reserved",
+    "rows": [],
+    "row_sections": [],
+    "cache_file": "work/cache/a699cbb531451f962b.html"
+  },
+  {
+    "url": "https://kdd2027.kdd.org/ai4sciences-track-call-for-papers/",
+    "final_url": "https://kdd2027.kdd.org/ai4sciences-track-call-for-papers/",
+    "http_status": 200,
+    "ok": true,
+    "checked_at": "2026-11-06T08:10:45+00:00",
+    "headers": {
+      "cache-control": "public, max-age=0, s-maxage=2592000",
+      "content-type": "text/html; charset=UTF-8",
+      "last-modified": "Fri, 30 Oct 2026 08:51:23 GMT"
+    },
+    "sha256": "43fdd778cbb1d1d9059a41cff6ea9ed170b3911664b1cf4fd42569e735160965",
+    "bytes": 85914,
+    "error": null,
+    "links": [
+      {
+        "url": "https://kdd2027.kdd.org/ai4sciences-track-call-for-papers/",
+        "title": "Skip to content"
+      },
+      {
+        "url": "https://kdd2027.kdd.org/",
+        "title": "KDD 2027"
+      },
+      {
+        "url": "https://kdd2027.kdd.org/research-track-call-for-papers/",
+        "title": "Research Track: Call for Papers"
+      },
+      {
+        "url": "https://kdd2027.kdd.org/applied-data-science-ads-track-call-for-papers/",
+        "title": "Applied Data Science (ADS) Track: Call for Papers"
+      },
+      {
+        "url": "https://kdd2027.kdd.org/datasets-and-benchmarks-track-call-for-papers/",
+        "title": "Datasets and Benchmarks Track: Call for Papers"
+      },
+      {
+        "url": "https://kdd2027.kdd.org/acm-kdd-2027-organizing-committee/",
+        "title": "Organizing Commitee"
+      },
+      {
+        "url": "https://kdd2027.kdd.org/frequently-asked-questions/",
+        "title": "FAQ"
+      },
+      {
+        "url": "https://time.is/Anywhere_on_Earth",
+        "title": "Anywhere on Earth (AoE)"
+      },
+      {
+        "url": "https://docs.openreview.net/getting-started/creating-an-openreview-profile",
+        "title": "how to create"
+      },
+      {
+        "url": "https://openreview.net/group?id=KDD.org/2027/AI4Sciences_Track_Cycle_1",
+        "title": "KDD 2027 AI4Sciences Track Cycle 1 (July) | OpenReview"
+      },
+      {
+        "url": "https://www.acm.org/publications/policies/new-acm-policy-on-authorship",
+        "title": "authorship policy"
+      },
+      {
+        "url": "https://www.acm.org/publications/policies/frequently-asked-questions",
+        "title": "use of generative AI tools"
+      },
+      {
+        "url": "https://www.acm.org/publications/proceedings-template",
+        "title": "ACM template and format"
+      },
+      {
+        "url": "https://www.overleaf.com/latex/templates/association-for-computing-machinery-acm-sig-proceedings-template/bmvfhcdnxfty",
+        "title": "available"
+      },
+      {
+        "url": "https://www.acm.org/publications/policies/plagiarism-overview",
+        "title": "policy against plagiarism, misrepresentation, and falsification"
+      },
+      {
+        "url": "https://forms.gle/xmSthisfc4i2Fe9k7",
+        "title": "https://forms.gle/xmSthisfc4i2Fe9k7"
+      },
+      {
+        "url": "https://www.acm.org/publications/policies/toc",
+        "title": "ACM Publications Policies"
+      },
+      {
+        "url": "https://www.acm.org/publications/policies/research-involving-human-participants-and-subjects",
+        "title": "ACM’s Publications Policy on Research Involving Human Participants and Subjects"
+      },
+      {
+        "url": "https://www.acm.org/special-interest-groups/volunteer-resources/acm-conflict-of-interest-policy",
+        "title": "ACM’s Conflict of Interest Policy"
+      },
+      {
+        "url": "https://www.acm.org/about-acm/acm-code-of-ethics-and-professional-conduct",
+        "title": "ACM’s Code of Ethics and Professional Conduct"
+      },
+      {
+        "url": "https://www.acm.org/publications/policies/copyright-policy",
+        "title": "here"
+      },
+      {
+        "url": "https://libraries.acm.org/acmopen/open-participants",
+        "title": "participating institutions"
+      },
+      {
+        "url": "https://www.acm.org/publications/policies/policy-on-open-access-apc-waivers-and-discounts",
+        "title": "APC Waivers and Discounts Policy"
+      }
+    ],
+    "text": "AI for Sciences Track: Call for Papers – KDD 2027 Skip to content KDD 2027\nKDD 2027 | San Jose\nCalls\nResearch Track: Call for Papers\nApplied Data Science (ADS) Track: Call for Papers\nDatasets and Benchmarks Track: Call for Papers\nAI for Sciences Track: Call for Papers\nProgram\nAttending\nRegistration\nHotel Information\nKDD Cup\nSponsors\nOrganizers\nOrganizing Commitee\nFAQ\nCalls\nResearch Track: Call for Papers\nApplied Data Science (ADS) Track: Call for Papers\nDatasets and Benchmarks Track: Call for Papers\nAI for Sciences Track: Call for Papers\nProgram\nAttending\nRegistration\nHotel Information\nKDD Cup\nSponsors\nOrganizers\nOrganizing Commitee\nFAQ\nAI for Sciences Track: Call for Papers\nKDD is the premier Data Science and AI conference with a Research Track, an Applied Data Science Track, a Datasets & Benchmarks Track, and an AI for Sciences Track. The conference will take place in August 2027 in San Jose, California.\nKDD has two submission cycles per year. This call details the CFP for Cycle 1 and invites submissions for the AI for Sciences Track. Authors should pay special attention to which track is most appropriate. Papers focusing on methodology development should consider the Research Track, and papers focusing on new datasets and benchmarks should consider the Datasets & Benchmarks Track. Papers may only be submitted to a single track and there are no transfers between tracks after the abstract deadline.\nThe important dates for the KDD 2027 First Cycle are:\nAbstract Deadline: July 19, 2026\nPaper Deadline: July 26, 2026\nAuthor Rebuttal Period: September 29-October 13, 2026\nNotification: November 14, 2026\nAll deadlines are end-of-day in the Anywhere on Earth (AoE) time zone. An abstract submission is required for both full paper and extended abstract types of submissions.\nSubmission Site\nWe are using OpenReview to manage the submissions and reviewing. Submissions will not be made public on OpenReview during the reviewing period.\nAll listed authors must have an up-to-date OpenReview profile. Here is information on how to create an OpenReview profile. Note OpenReview’s moderation policy for newly created profiles:\nNew profiles created without an institutional email will go through a moderation process that can take up to two weeks.\nNew profiles created with an institutional email will be activated automatically.\nThe OpenReview profile will be used to handle conflict of interest and paper matching. An incomplete OpenReview profile is sufficient ground for desk rejection.\nTo be considered complete, each author profile must be properly attributed with the following mandatory fields: current and past institutional affiliation (going back at least 5 years), homepage, DBLP (if there is prior publication), ORCID, Advisors and Recent Publications (if any). In addition, other fields such as Google Scholar, LinkedIn, Semantic Scholar, Advisees and Other Relations should be entered wherever applicable.\nAbstracts and papers can be submitted through OpenReview at this link: KDD 2027 AI4Sciences Track Cycle 1 (July) | OpenReview\nScope\nThe AI for Sciences Track aims to bring together researchers from AI, data sciences, and domain disciplines to advance the next generation of data-driven interdisciplinary research and scientific discovery. We focus on methods that enable interpretable and trustworthy AI systems to accelerate progress in various disciplines of science. The topics covered by this track include and are not limited to:\nAI-driven Scientific Discovery: Using machine learning and generative models to propose hypotheses and identify new laws or relationships in data.\nAI-accelerated Simulations and Modeling: Integrating neural surrogates, physics-informed models, or reinforcement learning to speed up scientific simulations and numerical solvers.\nAI for Data-rich Science: Handling massive experimental, observational, or sensor data (e.g., in genomics, particle physics, astronomy, climate science).\nScientific Foundation Models: Developing large-scale, cross-domain models that capture fundamental structures across scientific data (e.g., molecule-language models, multimodal science models).\nThe interdisciplinary scientific domains include and are not limited to:\nPhysical Sciences: Quantum chemistry, materials science, condensed matter physics, high-energy physics, astrophysics.\nBiomedical Sciences: Health sciences, healthcare, bioinformatics, epidemiology, pharmacology.\nLife Sciences: Systems biology, multiomics, neuroscience, plant/animal biology, nutrition.\nEnvironmental and Earth Sciences: Ecology, climate, agriculture, hydrology, energy systems, sustainability analytics.\nRobotics and Automation: AI-driven design and control, robotics for scientific experiments.\nTransportation and Urban Systems: Modeling human behavior and mobility patterns, predicting human and vehicle trajectories, and developing planning and optimization methods under resource constraints for AI-powered smart cities.\nSocial Sciences and Economics: Modeling human systems, policy simulations, and complex adaptive systems.\nEvaluation Criteria\nSubmissions will be reviewed with the same rigor as the main KDD conference but tailored to the specific needs and challenges of AI for Sciences. The key evaluation criteria include:\nUnique Data & Analysis: We encourage the use of domain-specific data that drive novel methodology designs and scientific discoveries. The datasets are encouraged but not required to be made publicly available before or after the publication. However, clear, detailed descriptions of how data was collected, preprocessed, managed, and analyzed are required . Submissions that directly use existing benchmark datasets without special considerations are less preferred.\nFocus of Studies: The studies should focus on advancing the science within the targeted discipline(s), with innovative use of AI, outline the challenges and gaps in adapting advanced AI methodologies innovatively to the specific scientific problems and associated datasets, highlight the scientific discoveries if any, with rigorous and comprehensive analysis and validations, and include only necessary theoretical and methodological contributions (i.e., avoid building unnecessarily complicated frameworks solely for the purpose of technical innovations). Submissions that mainly focus on building complex technical frameworks are less preferred.\nInterdisciplinary Collaborations: We encourage collaborations between disciplines, especially across AI/ML and the targeted scientific domains. Specifically, we expect submissions co-authored by experts from domains relevant to the studies, with clear domain-specific affiliations. Authors from the targeted domains are also expected to clearly underscore the key contributions of the work to their domain , along with discussions on specific challenges tackled by AI/ML as well as the challenges with using AI/ML in their domain of expertise. Submissions solely authored by AI/ML experts (or that do not clearly reveal the domain experts’ domain affiliations) are less preferred.\nEthics, Fairness, and Limitations: Submissions are required to address ethical considerations, including data privacy, consent, bias, and potential misuse as well as the limitations of the presented work. Authors are required to include a separate section titled Limitations and Ethical Considerations in the paper. Authors are also required to include a separate section titled Generative AI Usage in the paper, disclosing any usage of generative AI through the whole process of the research.\nSubmission Guidelines\nTypes of Submissions. The AI for Sciences Track is calling for two types of papers : 8-page full papers and 2-page extended abstracts. All full papers should present original unpublished work (refer to the Originality and Concurrent Submissions section), whereas all extended abstracts should present research already published or accepted for publication at high-impact journals– with a separate section titled Original Publication and Relevance to KDD in the paper clarifying the original publication venue and why the work is interesting to KDD. All full papers will be published by ACM and accessible via the ACM Digital Library upon acceptance (proper APC applies due to ACM’s new Open Access model). All extended abstracts will only be presented at the conference but not included in the conference proceedings (no APC, but conference registration and in-person presentation still required).\nDeadlines. The submission deadlines are strict and no extensions, regardless of circumstances, will be allowed. Placeholder or dummy abstracts are forbidden.\nNo placeholder abstracts. Placeholder or dummy abstracts are forbidden. Large changes to the title and abstract may result in a desk rejection.\nAuthorship. The ACM has an authorship policy stating who can be considered an author in a submission as well as the use of generative AI tools . Every person named as the author of a paper must have contributed substantially to the work described in the paper and/or to the writing of the paper and must take responsibility for the entire content of a paper.\nMaximum authorship. In the AI4Sciences Track, the number of submissions allowed per author is limited to a maximum of four per cycle (counting both types of submissions). If more than four papers are submitted with the same person listed as an author, the additional papers submitted after the first four by submission id, will be desk-rejected.\nAuthorship changes. The full list of author names, including the ordering, must be finalized by the submission deadline . There cannot be any addition, removal, or reordering of authors after the submission deadline. The only changes allowed are the correction of spelling mistakes or new affiliation.\nAnonymity. The review process for the AI for Sciences Track will be single-blind . Author names and affiliations should be listed. Submissions without author information in the PDF will be desk-rejected after the submission deadline.\nFormatting Requirements. Submissions must be in English, in double-column format, and must adhere to the ACM template and format (also available in Overleaf); Word users may use the Word Interim Template. The recommended setting for LaTeX is:\n\\documentclass[sigconf,review]{acmart}\nSubmissions must be a single PDF file: 8 (or 2) content pages as main paper, followed by References and an optional Appendix that has no page limits. The Appendix must follow the same format as the body of the paper. All regular and required sections should be included in the main paper (including the Limitations and Ethical Considerations section and the Generative AI Usage section). The Appendix can only contain details on reproducibility, proofs, pseudo-code, etc. The first 8 (or 2) pages should be self-contained , since reviewers are not required to read past that. Note that different limits will apply to camera-ready (refer to the Publication section).\nPapers in violation of these formatting requirements will be desk-rejected.\nOriginality and Concurrent Submissions. All full papers must present original work—this means that papers under review at or published/accepted to any peer-reviewed conference/journal with published proceedings cannot be submitted. Submissions that have been previously presented orally, as posters or abstracts-only, or in non-archival venues with no formal proceedings, including workshops or PhD symposia without proceedings, are allowed. Authors may submit work that is already available as a preprint (e.g., on arXiv or SSRN). The ACM has a strict policy against plagiarism, misrepresentation, and falsification that applies to all publications.\nResubmission. There will be no “Resubmit” decisions in this track. All papers will be a fresh submission during each cycle. Papers rejected from any other KDD tracks in the previous cycle can be submitted as a new paper to the AI4Sciences Track if the topics are highly related to this track. Papers rejected from the AI4Sciences Track in the previous cycle cannot be resubmitted within 12 months to the same track.\nServing as Reviewer. To ensure that all papers receive a sufficient number of high-quality reviewers, there is a requirement for authors to contribute to reviewing.\nEvery submission must nominate at least one author who is a qualified reviewer (i.e., authors with at least three papers in KDD or other related conferences). Only if no qualified reviewer exists in the author list, nominate the best-qualified author for consideration by the PC Chairs.\nAny author listed on three or more papers may be automatically signed up as a reviewer unless they are already serving as an AC.\nPlease nominate the reviewers here: https://forms.gle/xmSthisfc4i2Fe9k7 . This reviewer (self-)nomination form will be sent to all authors after the abstract deadline. The PC Chairs will screen the nominations before sending out reviewer invitations. Please accept the invitation if you are willing to deliver diligent and timely reviews.\nEthical Use of Data and Informed Consent. Authors are required to include a separate section titled Limitations and Ethical Considerations in the paper to address the ethical use of data and/or informed consent of research subjects. You and your co-authors are subject to all ACM Publications Policies , including ACM’s Publications Policy on Research Involving Human Participants and Subjects (posted in 2021). Please ensure all authors are familiar with these policies.\nPlease consult the regulations of your institution(s) indicating when a review by an Institutional Ethics Review Board (IRB) is needed. Note that submitting your research for approval by such may not always be sufficient. Even if such research has been approved by your IRB, the program committee might raise additional concerns about the ethical implications of the work and include these concerns in its review.\nSubmissions that do not follow these guidelines or do not view or print properly, will be desk-rejected.\nReviewing Process\nReviewing. Each submission will receive at least three independent reviews, overseen by an Area Chair (AC).\nAny use of generative AI tools during the reviewing process must be disclosed in the review form. In particular, verbatim uploading of any passage from the paper being reviewed to any generative AI tool is forbidden.\nRebuttal. Authors will have the chance to provide a response to each review during the rebuttal period. The ACs will consider the authors’ response to the points raised by the reviewers, as well as discussion among reviewers, to inform acceptance decisions.\nWithdrawal. Authors may use the withdrawal button on OpenReview up until the end of the rebuttal period. Beyond that, any late withdrawal will not be permitted in general.\nDecision. A range of factors including technical merit, originality, potential impact, quality of execution, quality of presentation, related work, reproducibility of results, and ethics, will be used by the ACs to make a recommendation. The PC Chairs will make the final decisions.\nConflict of Interest (COI) Policy\nAll authors and reviewers must declare conflicts of interest in OpenReview. A domain conflict (entered in Education & Career History) must be declared for employment at the same institution or company, regardless of geography/location, currently or in the last 12 months. A personal conflict should be declared when the following associations exist:\ncandidate for employment at the same institution or company\nco-author on book/paper or co-PI on a funded grant/research proposal in the last 24 months\nactive collaborator\nfamily relationship or close personal relationship\ngraduate advisee/advisor relationship, regardless of time elapsed since graduation\ndeep personal animosity\nIn general, we expect authors, PC, the organizing committee, and other volunteers to adhere to ACM’s Conflict of Interest Policy as well as the ACM’s Code of Ethics and Professional Conduct .\nAny transgression that falls short of ethical standards will be investigated and may face disciplinary actions. Such transgressions include, but are not limited to, falsification, dual submission, collusion, pressuring any member of the program committee. Convicted misconduct may result in a 3-year ban from SIGKDD events for all the authors.\nTo assess and be able to exclude CFP violations, authors must give consent to the SIGKDD to process and share their submission and other relevant data pertaining to the submission such as authors’ names, affiliations, and email addresses to related conference organizations. Any and all data will be processed by only the respective Program Chairs and the Ethics Committee Members.\nPublication and Presentation Policies\nPublication. All accepted full papers will be published by ACM and will be accessible via the ACM Digital Library, whereas all accepted extended abstracts will not be published and included in the conference proceedings. In the proceedings, each full paper will be allowed 12 pages (of which 9 pages are content pages). The additional content pages are intended for authors to incorporate reviewer feedback and enhance the quality of their papers, and only the References and Appendix can go into the last 3 pages. Any regular and required sections have to stay within the 9 main content pages.\nAll papers to be published and included in the proceedings need to meet the requirements of the camera-ready format required by ACM. Camera-ready versions of accepted papers can and should include all information to identify authors, and should acknowledge any funding received that directly supported the presented research. Such information should also stay within the main content pages. The rights retained by authors who transfer copyright to ACM can be found here .\nReproducibility. In their submission, authors may refer to online code repositories such as a GitHub repository, though not strictly required, it is highly recommended. After the submission deadline, there will be no further opportunity to share this with reviewers during the review process, as rebuttals and discussions will not allow hyperlinks.\nUpon acceptance, authors are strongly encouraged to make their code and data publicly available. We are promoting the use of the “Artifacts Available” badge in ACM Digital Library. If you release any code, dataset, or similar artifact to accompany your paper, and host it in a publicly available, archival repository for research artifacts that provides a Document Object Identifier (DOI), you are welcome to apply for this badge.\nThere will be two rounds of applications for the badge:\nUpon submission, authors can pledge that they will make their artifacts available upon publication. This pledge will be revealed to reviewers, who may consider this commitment positively. An accepted paper that later reneges on its pledge may have its acceptance retracted.\nUpon acceptance, authors who have not made such a pledge during submission, would still be welcome to apply for this badge during the camera-ready preparations.\nAn artifact evaluation committee will check the artifacts of all accepted papers for availability and relatedness to the paper after the acceptance notification.\nRegistration. To be included in the conference program (and proceedings where it applies), every accepted paper (either a full or an abstract paper) must be covered by a distinct conference registration, e.g., two multi-authored papers require two registrations, even if they have overlapping authors. This registration must be Full Conference (5-day) registration, at the standard (non-student) in-person rate, payment of which must be completed by the specified deadline. This registration requirement applies universally, regardless of attendance or presentation mode.\nPresentation. Every accepted paper (either a full or an abstract paper) must be presented in person at the conference. Only a portion of accepted papers will be selected to present orally at the conference, while all other accepted papers will only be presented as posters. No-show papers may be withdrawn from the conference program (and proceedings where it applies).\nOfficial Publication Date. The official publication date is the date the proceedings are made available in the ACM Digital Library. This date for KDD 2027 will be confirmed at a later stage. The official publication date affects the deadline for any patent filings related to published work.\nImportant update on ACM’s open access publishing model for 2027 ACM Conferences!\nAll ACM publications, including those from ACM-sponsored conferences, are 100% Open Access. Authors have two primary options for publishing Open Access articles with ACM: the ACM Open institutional model or by paying Article Processing Charges (APCs). With approximately 3,000 institutions already part of ACM Open, the majority of ACM-sponsored conference papers will not require APCs from authors or conferences (currently, around 76%).\nAuthors from institutions not participating in ACM Open will need to pay an APC to publish their papers, unless they qualify for a financial or discretionary waiver. To find out whether an APC applies to your article, please consult the list of participating institutions in ACM Open and review the APC Waivers and Discounts Policy . Please keep in mind that waivers are rare and are granted based on specific criteria set by ACM.\nTo support authors and institutions as they continue to adapt to ACM’s Open Access publishing model, the ACM Council has approved subsidized APC rates for calendar year 2027, allowing more time for institutions to join ACM Open. The subsidy will offer:\n$500 APC for ACM/SIG members\n$750 APC for non-members\nThis represents a 29% discount off current APC list pricing, funded directly by ACM. Authors are encouraged to help advocate for their institutions to join ACM Open during this transition period.\nThis temporary subsidized pricing will apply to all conferences scheduled for 2027.\nAI4Sciences Program Committee Chairs\nEmail: kdd27-ai4sciences-chairs@acm.org\nCarl Yang (Emory University)\nYuan Fang (Singapore Management University)\nLeman Akoglu (Carnegie Mellon University)\nKDD 2027 | San Jose\nAll rights reserved",
+    "rows": [],
+    "row_sections": [],
+    "cache_file": "work/cache/75ef8ea5a56ecfaaf2.html"
+  },
+  {
+    "url": "https://aaai.org/conference/aaai/aaai-27/aia-call/",
+    "final_url": "https://aaai.org/conference/aaai/aaai-27/aia-call/",
+    "http_status": 200,
+    "ok": true,
+    "checked_at": "2026-11-06T08:10:55+00:00",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "cache-control": "max-age=600, must-revalidate",
+      "last-modified": "Fri, 06 Nov 2026 08:10:54 GMT"
+    },
+    "sha256": "3240b63e5b30121ce35e53b4d2aaf510fdd95f04ce10f3f8a55736aa401e1a88",
+    "bytes": 207813,
+    "error": null,
+    "links": [
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/aia-call/",
+        "title": "Skip to main content"
+      },
+      {
+        "url": "https://aaai.org/",
+        "title": ""
+      },
+      {
+        "url": "https://aaaiprod.wpengine.com/",
+        "title": ""
+      },
+      {
+        "url": "https://aaai.org/about-aaai/",
+        "title": "About AAAI"
+      },
+      {
+        "url": "https://aaai.org/news/",
+        "title": "News"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-officers-and-committees/",
+        "title": "Officers and Committees"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-staff/",
+        "title": "Staff"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/bylaws-of-aaai/",
+        "title": "Bylaws"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-awards/",
+        "title": "Awards"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-awards/the-aaai-fellows-program/",
+        "title": "Fellows Program"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-awards/aaai-classic-paper-award/",
+        "title": "Classic Paper Award"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-awards/aaai-acm-sigai-doctoral-dissertation-award/",
+        "title": "Dissertation Award"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-awards/aaai-distinguished-service-award/",
+        "title": "Distinguished Service Award"
+      },
+      {
+        "url": "http://awards.acm.org/newell/",
+        "title": "Allen Newell Award"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/",
+        "title": "Outstanding Paper Award"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-awards/aaai-award-for-artificial-intelligence-for-the-benefit-of-humanity/",
+        "title": "AI for Humanity Award"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-awards/aaai-feigenbaum-prize/",
+        "title": "Feigenbaum Prize"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-awards/aaai-eaai-patrick-henry-winston-outstanding-educator-award/",
+        "title": "Patrick Henry Winston Outstanding Educator Award"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-awards/robert-s-engelmore-memorial-lecture-award/",
+        "title": "Engelmore Award"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-awards/aaai-isef-awards/",
+        "title": "AAAI ISEF Awards"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-awards/aaai-senior-member-status/",
+        "title": "Senior Member Status"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-awards/",
+        "title": "Conference Awards"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/partnerships/",
+        "title": "Partnerships"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-resources/",
+        "title": "Resources"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/mailing-lists/",
+        "title": "Mailing Lists"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/past-aaai-presidential-addresses/",
+        "title": "Past Presidential Addresses"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/presidential-panel-on-the-future-of-ai-research/",
+        "title": "AAAI 2025 Presidential Panel on the Future of AI Research"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-presidential-panel-on-long-term-ai-futures-2008-2009/",
+        "title": "Presidential Panel on Long-Term AI Futures"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/ai-science-policy/",
+        "title": "Past Policy Reports"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/ai-science-policy/the-role-of-intelligent-systems-in-the-national-information-infrastructure/",
+        "title": "The Role of Intelligent Systems in the National Information Infrastructure (1995)"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/ai-science-policy/a-report-to-arpa-on-twenty-first-century-intelligent-systems/",
+        "title": "A Report to ARPA on Twenty-First Century Intelligent Systems (1994)"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-logos/",
+        "title": "Logos"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/ethics-and-plurality/",
+        "title": "Ethics & Plurality"
+      },
+      {
+        "url": "https://aaai.org/aaai-conferences-and-symposia/",
+        "title": "Conferences & Symposia"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/",
+        "title": "AAAI Conference"
+      },
+      {
+        "url": "https://aaai.org/conference/aies/",
+        "title": "AIES AAAI/ACM"
+      },
+      {
+        "url": "https://aaai.org/conference/aiide-2/",
+        "title": "AIIDE"
+      },
+      {
+        "url": "https://aaai.org/conference/eaai/",
+        "title": "EAAI"
+      },
+      {
+        "url": "https://aaai.org/conference/hcomp/",
+        "title": "HCOMP"
+      },
+      {
+        "url": "https://aaai.org/conference/iaai/",
+        "title": "IAAI"
+      },
+      {
+        "url": "https://aaai.org/conference/icwsm/",
+        "title": "ICWSM"
+      },
+      {
+        "url": "https://aaai.org/conference/spring-symposia/",
+        "title": "Spring Symposia"
+      },
+      {
+        "url": "https://aaai.org/conference/summer-symposia/",
+        "title": "Summer Symposia"
+      },
+      {
+        "url": "https://aaai.org/conference/fall-symposia/",
+        "title": "Fall Symposia"
+      },
+      {
+        "url": "https://aaai.org/aaai-conferences-and-symposia/aaai-code-of-conduct-for-conferences-and-events/",
+        "title": "Code of Conduct for Conferences and Events"
+      },
+      {
+        "url": "https://aaai.org/aaai-publications/",
+        "title": "Publications"
+      },
+      {
+        "url": "https://onlinelibrary.wiley.com/journal/23719621",
+        "title": "AI Magazine"
+      },
+      {
+        "url": "https://aaai.org/aaai-publications/aaai-conference-proceedings/",
+        "title": "Conference Proceedings"
+      },
+      {
+        "url": "https://aaai.org/aaai-publications/aaai-publication-policies-guidelines/",
+        "title": "AAAI Publication Policies & Guidelines"
+      },
+      {
+        "url": "https://aaai.org/aaai-publications/request-to-reproduce-copyrighted-materials/",
+        "title": "Request to Reproduce Copyrighted Materials"
+      },
+      {
+        "url": "https://aaai.org/aaai-publications/contribute/",
+        "title": "Contribute"
+      },
+      {
+        "url": "https://www.proceedings.com/association-for-the-advancement-of-artificial-intelligence-aaai/",
+        "title": "Order Proceedings"
+      },
+      {
+        "url": "https://aaai.org/ai-magazine/",
+        "title": "AI Magazine"
+      },
+      {
+        "url": "https://aaai.org/membership/",
+        "title": "Membership"
+      },
+      {
+        "url": "https://aaai.memberclicks.net/",
+        "title": "Member Login"
+      },
+      {
+        "url": "https://aaai.org/membership/aaai-chapter-program/",
+        "title": "Chapters"
+      },
+      {
+        "url": "https://aaai.org/membership/aaaix-2026-events/",
+        "title": "AAAI-x 2026 Events"
+      },
+      {
+        "url": "https://aaai.org/membership/aix-pop-up/",
+        "title": "Call for Proposals: AAAI-Sponsored “AIx” Pop-Up Events Worldwide"
+      },
+      {
+        "url": "https://aaai.org/aaai-educational-ai-videos/",
+        "title": "AAAI Educational AI Videos Award"
+      },
+      {
+        "url": "https://careers.aaai.org/",
+        "title": "AI Jobs"
+      },
+      {
+        "url": "https://aitopics.org/search",
+        "title": "AITopics"
+      },
+      {
+        "url": "https://aaai.org/contact-aaai/",
+        "title": "Contact"
+      },
+      {
+        "url": "https://twitter.com/RealAAAI",
+        "title": "Twitter"
+      },
+      {
+        "url": "https://www.facebook.com/AAAIOrg/",
+        "title": "Facebook"
+      },
+      {
+        "url": "https://www.linkedin.com/company/association-for-the-advancement-of-artificial-intelligence-aaai-/",
+        "title": "LinkedIn"
+      },
+      {
+        "url": "https://aaai.org",
+        "title": "Home"
+      },
+      {
+        "url": "https://aaaiprod.wpengine.com/aaai-conferences-and-symposia/",
+        "title": "Conferences"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/",
+        "title": "AAAI-27"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/eaai-27-call/",
+        "title": "EAAI-27"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/iaai-27-call/",
+        "title": "IAAI-27"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/accommodation/",
+        "title": "Accommodations and Travel"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/aaai-27-aaai-acm-sigai-job-fair/",
+        "title": "Job Fair"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/aaai-27-onsite-childcare/",
+        "title": "Onsite Childcare"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/aaai-27-registration/",
+        "title": "Registration Information"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/student-scholar-volunteer-program/",
+        "title": "Student Scholar Volunteer Program"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/visa-letters-of-invitation/",
+        "title": "Visa Letters of Invitation"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/main-technical-track-call/",
+        "title": "Main Technical Track"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/aisi-call/",
+        "title": "Special Track on AI for Social Impact"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/bridge-program-call-for-proposals/",
+        "title": "Bridge Program"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/aaai-27-call-for-community-activities/",
+        "title": "Community Activities"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/demonstration-call/",
+        "title": "Demonstration Program"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/thirty-second-aaai-sigai-doctoral-consortium-call-for-proposals/",
+        "title": "Doctoral Consortium"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/journal-track-call-for-papers/",
+        "title": "Journal Track"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/new-faculty-highlights-call-for-proposals/",
+        "title": "New Faculty Highlights"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/student-abstract-and-poster-program-call-for-proposals/",
+        "title": "Student Abstract and Poster Program"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/senior-member-presentation-track-call-for-proposals/",
+        "title": "Senior Member Presentation Track"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/tutorial-and-lab-forum-call-for-proposal/",
+        "title": "Tutorial and Lab Program"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/undergraduate-consortium-call-for-participation/",
+        "title": "Undergraduate Consortium"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/workshops-call/",
+        "title": "Workshops"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/become-a-sponsor/",
+        "title": "Become a Sponsor"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/policies-aaai-27-authors/",
+        "title": "Policies for AAAI-27 Authors"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/organizers/",
+        "title": "Conference Organizers"
+      },
+      {
+        "url": "https://aaai.org/authorkit27/",
+        "title": "AAAI-27 Author Kit"
+      },
+      {
+        "url": "https://openreview.net/group?id=AAAI.org/2027/AI_Alignment_Track",
+        "title": "Submission Site"
+      },
+      {
+        "url": "https://aaai.org/category/aaai-conference/",
+        "title": "AAAI Conference"
+      },
+      {
+        "url": "https://wordpress.org/plugins/gdpr-cookie-compliance/",
+        "title": "Powered by GDPR Cookie Compliance"
+      }
+    ],
+    "text": "Call for the Special Track on AI Alignment - AAAI\nSkip to main content\nAAAI\nAssociation for the Advancement of Artificial Intelligence\nMenu\nAAAI\nAssociation for the Advancement of Artificial Intelligence\nMenu\nAbout AAAI\nNews\nOfficers and Committees\nStaff\nBylaws\nAwards\nFellows Program\nClassic Paper Award\nDissertation Award\nDistinguished Service Award\nAllen Newell Award\nOutstanding Paper Award\nAI for Humanity Award\nFeigenbaum Prize\nPatrick Henry Winston Outstanding Educator Award\nEngelmore Award\nAAAI ISEF Awards\nSenior Member Status\nConference Awards\nPartnerships\nResources\nMailing Lists\nPast Presidential Addresses\nAAAI 2025 Presidential Panel on the Future of AI Research\nPresidential Panel on Long-Term AI Futures\nPast Policy Reports\nThe Role of Intelligent Systems in the National Information Infrastructure (1995)\nA Report to ARPA on Twenty-First Century Intelligent Systems (1994)\nLogos\nEthics & Plurality\nConferences & Symposia\nAAAI Conference\nAIES AAAI/ACM\nAIIDE\nEAAI\nHCOMP\nIAAI\nICWSM\nSpring Symposia\nSummer Symposia\nFall Symposia\nCode of Conduct for Conferences and Events\nPublications\nAI Magazine\nConference Proceedings\nAAAI Publication Policies & Guidelines\nRequest to Reproduce Copyrighted Materials\nContribute\nOrder Proceedings\nAI Magazine\nMembership\nMember Login\nChapters\nAAAI-x 2026 Events\nCall for Proposals: AAAI-Sponsored “AIx” Pop-Up Events Worldwide\nAAAI Educational AI Videos Award\nAI Jobs\nAITopics\nContact\nTwitter\nFacebook\nLinkedIn\nHome / Conferences / AAAI Conference on Artificial Intelligence / AAAI-27 /\nJuly 20, 2026\nThe 41st Annual AAAI Conference on Artificial Intelligence\nFebruary 16 – February 23, 2027 | Montréal, Canada\nAAAI-27\nEAAI-27\nIAAI-27\nAttend\nAccommodations and Travel\nJob Fair\nOnsite Childcare\nRegistration Information\nStudent Scholar Volunteer Program\nVisa Letters of Invitation\nCalls\nMain Technical Track\nSpecial Track on AI Alignment\nSpecial Track on AI for Social Impact\nBridge Program\nCommunity Activities\nDemonstration Program\nDoctoral Consortium\nEAAI-27\nIAAI-27\nJournal Track\nNew Faculty Highlights\nStudent Abstract and Poster Program\nSenior Member Presentation Track\nTutorial and Lab Program\nUndergraduate Consortium\nWorkshops\nSponsors\nBecome a Sponsor\nPolicies and Guidelines\nPolicies for AAAI-27 Authors\nConference Organizers\nAAAI-27 Author Kit AIA Timetable for Authors\nNote: all deadlines are “anywhere on earth” (UTC-12)\nAugust 14, 2026\nAbstracts due at 11:59 PM UTC-12\nAugust 21, 2026\nFull papers due at 11:59 PM UTC-12\nAugust 24, 2026\nSupplementary material and code due by 11:59 PM UTC-12\nOctober 27-November 2, 2026\nAuthor feedback window\nNovember 30, 2026\nNotification of final acceptance or rejection\nDecember 14, 2026\nSubmission of camera-ready files\nFebruary 16-23, 2027\nAAAI-26 Conference\nNote: Deadlines are track-specific and may differ from those for other tracks.\nCall for the Special Track on AI Alignment\nSubmission Site\nAAAI-27 is pleased to continue our special track focused on AI Alignment. This track recognizes that as we begin to build more and more capable AI systems, it becomes crucial to ensure that the goals and actions of such systems are aligned with human values. To accomplish this, we need to understand the risks of these systems and research methods to mitigate these risks. These questions arise at the frontier of capability, and also in the systems that are already widely deployed. The track covers many different aspects of AI Alignment, including but not limited to the following topics:\nValue alignment and reward modeling: How do we accurately model a diverse set of human preferences, and ensure that AI systems are aligned to these same preferences? How do choices across the training pipeline, from pretraining data through post-training, determine which alignment properties persist under later capabilities training, fine-tuning, and distillation?\nScalable oversight and control: How can we effectively supervise, monitor and control increasingly capable AI systems? How do we ensure that such systems behave according to predefined safety considerations? What visibility and accountability should apply to systems that developers deploy internally?\nRobustness and security: How do we create AI systems that maintain important alignment and/or safety properties in new or adversarial environments? How are safety properties stripped away by jailbreaks, prompt injection, tampering with safeguards, or poisoning of alignment procedures, and how do we mitigate this?\nInterpretability: How can interpretability support effective auditing and monitoring? What role does interpretability play in the development cycle? How can we understand and explain the operations of AI models to a diverse set of stakeholders?\nGovernance: How do we collectively manage the development and deployment of AI models to ensure broad societal benefits and fairly distributed societal risks? What technical analysis and tooling supports effective governance, including evaluations, safeguards, access controls, third-party assessment, audit, and incident reporting?\nRecursive self-improvement and automated AI research: How can we control and monitor systems that may surpass human intelligence and capabilities? How do we oversee systems that conduct AI research, including safety research, and how would we recognize that such oversight is failing?\nEvaluation: How can we evaluate the safety of models and the effectiveness of alignment techniques? How do we know that an evaluation measures what it claims to measure? What happens to measurement when systems recognize that they are being tested?\nPluralistic alignment and participation: How can we engage impacted individuals and communities in shaping alignment targets for AI systems? How should systems behave when those values conflict? What evaluations would credibly establish that they do?\nHuman-AI interaction and alignment: How do interactions between humans and AI systems shape alignment? How can we design and evaluate these interactions to support human values, intentions, and oversight as AI systems become more capable? How do we measure persuasion, manipulation, sycophancy, and emotional reliance?\nMulti-agent and societal-scale alignment: How does alignment change when many AI systems, and mixed human-AI organizations, act together? How do we model or measure the cumulative effects of widespread deployment on institutions, labor, epistemics, and human influence?\nThe goal of this track at AAAI-27 is to bring these problems to the forefront of the academic and research communities, highlighting these challenges as fundamental research questions on the same level as more traditional AI capabilities research.\nThis page outlines the specific track focus of the AI Alignment Track, as well as review criteria unique to this track. The logistical submission process of the track will mirror those of the main AAAI-27 conference, and more information can be found in the main AAAI-27 Call for Papers.\nSubmissions to this special track will follow the regular AAAI technical paper submission procedure but the authors need to select the AI Alignment (AIA) special track . There will be no transfer of papers between the AAAI-27 main track and the AI Alignment track; therefore, authors will need to decide to which track they want to submit their paper. If you have already submitted to the main track, please withdraw that submission and create a new submission for the special track.\nPapers submitted to this track will be evaluated using the following criteria, which are similar but slightly different from the criteria used for main track submissions.\nRelevance to AI Alignment: Does the paper address a problem central to the challenge of developing safe and secure AI systems, aligned with human values?\nEngagement with existing literature: Does the paper situate itself within the field of AI Alignment, highlighting previous approaches to the problem and relevant methods that have been developed by researchers to address the problem?\nMethodological or analysis novelty: Does the paper present a new method or bring a new perspective/analysis to the topic?\nQuality of evaluation: Is the method or approach evaluated sufficiently to prove its utility to better achieving or understanding the objective of AI Alignment?\nEmpirical and infrastructural contribution: Does the paper contribute a rigorous measurement, study, dataset, benchmark, or tool that the community can build on, and, where human participants are involved, is the study designed appropriately?\nSubmission Limit\nSubmissions are limited to 7 pages of main content, with a maximum total length of 9 pages. Any pages beyond page 7 are reserved exclusively for references.\nAuthors may submit supplementary material, but please note that reviewers are not required to review this material. Any material critical to the evaluation of the paper should be included in the main body of the paper.\nQuestions and Suggestions\nConcerning author instructions should be sent to workflowchairs@aaai.zendesk.com and for conference registration, write to aaai27@aaai.org . For topics specific to the AI Alignment track, please contact the chairs of the AI Alignment track at aaai27aialignment@aaai.org .\nNew OpenReview profiles created without an institutional email go through a moderation process that can take up to two weeks, if authors have an issue, please contact the chairs right away at aaai27aialignment@aaai.org .\nDylan Hadfield-Menell (Massachusetts Institute of Technology, USA)\nMitchell Gordon (Massachusetts Institute of Technology, USA)\nAI Alignment Keywords\nAIA: Value Alignment\nAIA: Preference Modeling\nAIA: Pretraining and Data Interventions\nAIA: Scalable Oversight\nAIA: Corrigibility and Controllability\nAIA: AI Control and Monitoring\nAIA: Robustness\nAIA: Prompt Injection and Agent Security\nAIA: Safety Constraints\nAIA: Interpretability\nAIA: Auditing and Assurance\nAIA: Governance\nAIA: Recursive Self-Improvement\nAIA: Evaluation\nAIA: Evaluation Validity\nAIA: Human-AI Interaction\nAIA: Manipulation and Sycophancy\nAIA: Pluralistic Alignment\nAIA: Participation\nAIA: Multi-Agent Systems\nAIA: Societal-Scale Effects\nAIA: Other\nTimeline\nAbstract Submission Deadline: August 14, 2026.\nPaper Submission Deadline: August 21, 2026.\nSupplementary Materials and Code: August 24, 2026.\nAuthor Feedback: October 27–November 2, 2026.\nFinal notification: November 30, 2026.\nCamera-ready: December 14, 2026\nConference: February 16–23, 2027\nContact\nFor general inquiries: workflowchairs@aaai.zendesk.com\nTo contact the chairs: aaai27aialignment@aaai.org\nCategories: AAAI Conference\nWe use cookies on our website to give you the most relevant experience by remembering your preferences and repeat visits. By clicking “Accept All”, you consent to the use of ALL the cookies. However, you may visit \"Cookie Settings\" to provide a controlled consent. Cookie Settings Accept All Manage consent Close\nPrivacy Overview\nThis website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience. Necessary Necessary Always Enabled Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously.\nCookie Duration Description\ncookielawinfo-checkbox-analytics 11 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category \"Analytics\".\ncookielawinfo-checkbox-functional 11 months The cookie is set by GDPR cookie consent to record the user consent for the cookies in the category \"Functional\".\ncookielawinfo-checkbox-necessary 11 months This cookie is set by GDPR Cookie Consent plugin. The cookies is used to store the user consent for the cookies in the category \"Necessary\".\ncookielawinfo-checkbox-others 11 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category \"Other.\ncookielawinfo-checkbox-performance 11 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category \"Performance\".\nviewed_cookie_policy 11 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether or not user has consented to the use of cookies. It does not store any personal data.\nFunctional Functional Functional cookies help to perform certain functionalities like sharing the content of the website on social media platforms, collect feedbacks, and other third-party features. Performance Performance Performance cookies are used to understand and analyze the key performance indexes of the website which helps in delivering a better user experience for the visitors. Analytics Analytics Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc. Advertisement Advertisement Advertisement cookies are used to provide visitors with relevant ads and marketing campaigns. These cookies track visitors across websites and collect information to provide customized ads. Others Others Other uncategorized cookies are those that are being analyzed and have not been classified into a category as yet. SAVE & ACCEPT\nWe are using cookies to give you the best experience on our website.\nYou can find out more about which cookies we are using or switch them off in settings .\nAccept Close GDPR Cookie Settings\nPrivacy Overview\nStrictly Necessary Cookies\nPowered by GDPR Cookie Compliance Privacy Overview\nThis website uses cookies so that we can provide you with the best user experience possible. Cookie information is stored in your browser and performs functions such as recognising you when you return to our website and helping our team to understand which sections of the website you find most interesting and useful.\nStrictly Necessary Cookies\nStrictly Necessary Cookie should be enabled at all times so that we can save your preferences for cookie settings.\nEnable or Disable Cookies Enabled Disabled Enable All Save Settings",
+    "rows": [
+      [
+        "Cookie",
+        "Duration",
+        "Description"
+      ],
+      [
+        "cookielawinfo-checkbox-analytics",
+        "11 months",
+        "This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category \"Analytics\"."
+      ],
+      [
+        "cookielawinfo-checkbox-functional",
+        "11 months",
+        "The cookie is set by GDPR cookie consent to record the user consent for the cookies in the category \"Functional\"."
+      ],
+      [
+        "cookielawinfo-checkbox-necessary",
+        "11 months",
+        "This cookie is set by GDPR Cookie Consent plugin. The cookies is used to store the user consent for the cookies in the category \"Necessary\"."
+      ],
+      [
+        "cookielawinfo-checkbox-others",
+        "11 months",
+        "This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category \"Other."
+      ],
+      [
+        "cookielawinfo-checkbox-performance",
+        "11 months",
+        "This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category \"Performance\"."
+      ],
+      [
+        "viewed_cookie_policy",
+        "11 months",
+        "The cookie is set by the GDPR Cookie Consent plugin and is used to store whether or not user has consented to the use of cookies. It does not store any personal data."
+      ]
+    ],
+    "row_sections": [
+      "Privacy Overview",
+      "Privacy Overview",
+      "Privacy Overview",
+      "Privacy Overview",
+      "Privacy Overview",
+      "Privacy Overview",
+      "Privacy Overview"
+    ],
+    "cache_file": "work/cache/4a38e5768acc597630.html"
+  },
+  {
+    "url": "https://aaai.org/conference/aaai/aaai-27/aisi-call/",
+    "final_url": "https://aaai.org/conference/aaai/aaai-27/aisi-call/",
+    "http_status": 200,
+    "ok": true,
+    "checked_at": "2026-11-06T08:10:53+00:00",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "cache-control": "max-age=600, must-revalidate",
+      "last-modified": "Fri, 06 Nov 2026 08:10:53 GMT"
+    },
+    "sha256": "2b3670ae9accd8800b001d52941676c72f9f087e57049cb205e8a499582aed1f",
+    "bytes": 209816,
+    "error": null,
+    "links": [
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/aisi-call/",
+        "title": "Skip to main content"
+      },
+      {
+        "url": "https://aaai.org/",
+        "title": ""
+      },
+      {
+        "url": "https://aaaiprod.wpengine.com/",
+        "title": ""
+      },
+      {
+        "url": "https://aaai.org/about-aaai/",
+        "title": "About AAAI"
+      },
+      {
+        "url": "https://aaai.org/news/",
+        "title": "News"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-officers-and-committees/",
+        "title": "Officers and Committees"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-staff/",
+        "title": "Staff"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/bylaws-of-aaai/",
+        "title": "Bylaws"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-awards/",
+        "title": "Awards"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-awards/the-aaai-fellows-program/",
+        "title": "Fellows Program"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-awards/aaai-classic-paper-award/",
+        "title": "Classic Paper Award"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-awards/aaai-acm-sigai-doctoral-dissertation-award/",
+        "title": "Dissertation Award"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-awards/aaai-distinguished-service-award/",
+        "title": "Distinguished Service Award"
+      },
+      {
+        "url": "http://awards.acm.org/newell/",
+        "title": "Allen Newell Award"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/",
+        "title": "Outstanding Paper Award"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-awards/aaai-award-for-artificial-intelligence-for-the-benefit-of-humanity/",
+        "title": "AI for Humanity Award"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-awards/aaai-feigenbaum-prize/",
+        "title": "Feigenbaum Prize"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-awards/aaai-eaai-patrick-henry-winston-outstanding-educator-award/",
+        "title": "Patrick Henry Winston Outstanding Educator Award"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-awards/robert-s-engelmore-memorial-lecture-award/",
+        "title": "Engelmore Award"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-awards/aaai-isef-awards/",
+        "title": "AAAI ISEF Awards"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-awards/aaai-senior-member-status/",
+        "title": "Senior Member Status"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-awards/",
+        "title": "Conference Awards"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/partnerships/",
+        "title": "Partnerships"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-resources/",
+        "title": "Resources"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/mailing-lists/",
+        "title": "Mailing Lists"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/past-aaai-presidential-addresses/",
+        "title": "Past Presidential Addresses"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/presidential-panel-on-the-future-of-ai-research/",
+        "title": "AAAI 2025 Presidential Panel on the Future of AI Research"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-presidential-panel-on-long-term-ai-futures-2008-2009/",
+        "title": "Presidential Panel on Long-Term AI Futures"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/ai-science-policy/",
+        "title": "Past Policy Reports"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/ai-science-policy/the-role-of-intelligent-systems-in-the-national-information-infrastructure/",
+        "title": "The Role of Intelligent Systems in the National Information Infrastructure (1995)"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/ai-science-policy/a-report-to-arpa-on-twenty-first-century-intelligent-systems/",
+        "title": "A Report to ARPA on Twenty-First Century Intelligent Systems (1994)"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/aaai-logos/",
+        "title": "Logos"
+      },
+      {
+        "url": "https://aaai.org/about-aaai/ethics-and-plurality/",
+        "title": "Ethics & Plurality"
+      },
+      {
+        "url": "https://aaai.org/aaai-conferences-and-symposia/",
+        "title": "Conferences & Symposia"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/",
+        "title": "AAAI Conference"
+      },
+      {
+        "url": "https://aaai.org/conference/aies/",
+        "title": "AIES AAAI/ACM"
+      },
+      {
+        "url": "https://aaai.org/conference/aiide-2/",
+        "title": "AIIDE"
+      },
+      {
+        "url": "https://aaai.org/conference/eaai/",
+        "title": "EAAI"
+      },
+      {
+        "url": "https://aaai.org/conference/hcomp/",
+        "title": "HCOMP"
+      },
+      {
+        "url": "https://aaai.org/conference/iaai/",
+        "title": "IAAI"
+      },
+      {
+        "url": "https://aaai.org/conference/icwsm/",
+        "title": "ICWSM"
+      },
+      {
+        "url": "https://aaai.org/conference/spring-symposia/",
+        "title": "Spring Symposia"
+      },
+      {
+        "url": "https://aaai.org/conference/summer-symposia/",
+        "title": "Summer Symposia"
+      },
+      {
+        "url": "https://aaai.org/conference/fall-symposia/",
+        "title": "Fall Symposia"
+      },
+      {
+        "url": "https://aaai.org/aaai-conferences-and-symposia/aaai-code-of-conduct-for-conferences-and-events/",
+        "title": "Code of Conduct for Conferences and Events"
+      },
+      {
+        "url": "https://aaai.org/aaai-publications/",
+        "title": "Publications"
+      },
+      {
+        "url": "https://onlinelibrary.wiley.com/journal/23719621",
+        "title": "AI Magazine"
+      },
+      {
+        "url": "https://aaai.org/aaai-publications/aaai-conference-proceedings/",
+        "title": "Conference Proceedings"
+      },
+      {
+        "url": "https://aaai.org/aaai-publications/aaai-publication-policies-guidelines/",
+        "title": "AAAI Publication Policies & Guidelines"
+      },
+      {
+        "url": "https://aaai.org/aaai-publications/request-to-reproduce-copyrighted-materials/",
+        "title": "Request to Reproduce Copyrighted Materials"
+      },
+      {
+        "url": "https://aaai.org/aaai-publications/contribute/",
+        "title": "Contribute"
+      },
+      {
+        "url": "https://www.proceedings.com/association-for-the-advancement-of-artificial-intelligence-aaai/",
+        "title": "Order Proceedings"
+      },
+      {
+        "url": "https://aaai.org/ai-magazine/",
+        "title": "AI Magazine"
+      },
+      {
+        "url": "https://aaai.org/membership/",
+        "title": "Membership"
+      },
+      {
+        "url": "https://aaai.memberclicks.net/",
+        "title": "Member Login"
+      },
+      {
+        "url": "https://aaai.org/membership/aaai-chapter-program/",
+        "title": "Chapters"
+      },
+      {
+        "url": "https://aaai.org/membership/aaaix-2026-events/",
+        "title": "AAAI-x 2026 Events"
+      },
+      {
+        "url": "https://aaai.org/membership/aix-pop-up/",
+        "title": "Call for Proposals: AAAI-Sponsored “AIx” Pop-Up Events Worldwide"
+      },
+      {
+        "url": "https://aaai.org/aaai-educational-ai-videos/",
+        "title": "AAAI Educational AI Videos Award"
+      },
+      {
+        "url": "https://careers.aaai.org/",
+        "title": "AI Jobs"
+      },
+      {
+        "url": "https://aitopics.org/search",
+        "title": "AITopics"
+      },
+      {
+        "url": "https://aaai.org/contact-aaai/",
+        "title": "Contact"
+      },
+      {
+        "url": "https://twitter.com/RealAAAI",
+        "title": "Twitter"
+      },
+      {
+        "url": "https://www.facebook.com/AAAIOrg/",
+        "title": "Facebook"
+      },
+      {
+        "url": "https://www.linkedin.com/company/association-for-the-advancement-of-artificial-intelligence-aaai-/",
+        "title": "LinkedIn"
+      },
+      {
+        "url": "https://aaai.org",
+        "title": "Home"
+      },
+      {
+        "url": "https://aaaiprod.wpengine.com/aaai-conferences-and-symposia/",
+        "title": "Conferences"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/",
+        "title": "AAAI-27"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/eaai-27-call/",
+        "title": "EAAI-27"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/iaai-27-call/",
+        "title": "IAAI-27"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/accommodation/",
+        "title": "Accommodations and Travel"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/aaai-27-aaai-acm-sigai-job-fair/",
+        "title": "Job Fair"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/aaai-27-onsite-childcare/",
+        "title": "Onsite Childcare"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/aaai-27-registration/",
+        "title": "Registration Information"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/student-scholar-volunteer-program/",
+        "title": "Student Scholar Volunteer Program"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/visa-letters-of-invitation/",
+        "title": "Visa Letters of Invitation"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/main-technical-track-call/",
+        "title": "Main Technical Track"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/aia-call/",
+        "title": "Special Track on AI Alignment"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/bridge-program-call-for-proposals/",
+        "title": "Bridge Program"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/aaai-27-call-for-community-activities/",
+        "title": "Community Activities"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/demonstration-call/",
+        "title": "Demonstration Program"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/thirty-second-aaai-sigai-doctoral-consortium-call-for-proposals/",
+        "title": "Doctoral Consortium"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/journal-track-call-for-papers/",
+        "title": "Journal Track"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/new-faculty-highlights-call-for-proposals/",
+        "title": "New Faculty Highlights"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/student-abstract-and-poster-program-call-for-proposals/",
+        "title": "Student Abstract and Poster Program"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/senior-member-presentation-track-call-for-proposals/",
+        "title": "Senior Member Presentation Track"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/tutorial-and-lab-forum-call-for-proposal/",
+        "title": "Tutorial and Lab Program"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/undergraduate-consortium-call-for-participation/",
+        "title": "Undergraduate Consortium"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/workshops-call/",
+        "title": "Workshops"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/become-a-sponsor/",
+        "title": "Become a Sponsor"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/policies-aaai-27-authors/",
+        "title": "Policies for AAAI-27 Authors"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/organizers/",
+        "title": "Conference Organizers"
+      },
+      {
+        "url": "https://aaai.org/authorkit27/",
+        "title": "AAAI-27 Author Kit"
+      },
+      {
+        "url": "https://openreview.net/group?id=AAAI.org/2027/Artificial_Intelligence_for_Social_Impact_Track",
+        "title": "Paper submission"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-27/submission-instructions/",
+        "title": "Submission Instructions"
+      },
+      {
+        "url": "https://aaai.org/conference/aaai/aaai-26/main-technical-track/",
+        "title": "here"
+      },
+      {
+        "url": "https://aaai.org/category/aaai-conference/",
+        "title": "AAAI Conference"
+      },
+      {
+        "url": "https://wordpress.org/plugins/gdpr-cookie-compliance/",
+        "title": "Powered by GDPR Cookie Compliance"
+      }
+    ],
+    "text": "Call for the Special Track on AI for Social Impact - AAAI\nSkip to main content\nAAAI\nAssociation for the Advancement of Artificial Intelligence\nMenu\nAAAI\nAssociation for the Advancement of Artificial Intelligence\nMenu\nAbout AAAI\nNews\nOfficers and Committees\nStaff\nBylaws\nAwards\nFellows Program\nClassic Paper Award\nDissertation Award\nDistinguished Service Award\nAllen Newell Award\nOutstanding Paper Award\nAI for Humanity Award\nFeigenbaum Prize\nPatrick Henry Winston Outstanding Educator Award\nEngelmore Award\nAAAI ISEF Awards\nSenior Member Status\nConference Awards\nPartnerships\nResources\nMailing Lists\nPast Presidential Addresses\nAAAI 2025 Presidential Panel on the Future of AI Research\nPresidential Panel on Long-Term AI Futures\nPast Policy Reports\nThe Role of Intelligent Systems in the National Information Infrastructure (1995)\nA Report to ARPA on Twenty-First Century Intelligent Systems (1994)\nLogos\nEthics & Plurality\nConferences & Symposia\nAAAI Conference\nAIES AAAI/ACM\nAIIDE\nEAAI\nHCOMP\nIAAI\nICWSM\nSpring Symposia\nSummer Symposia\nFall Symposia\nCode of Conduct for Conferences and Events\nPublications\nAI Magazine\nConference Proceedings\nAAAI Publication Policies & Guidelines\nRequest to Reproduce Copyrighted Materials\nContribute\nOrder Proceedings\nAI Magazine\nMembership\nMember Login\nChapters\nAAAI-x 2026 Events\nCall for Proposals: AAAI-Sponsored “AIx” Pop-Up Events Worldwide\nAAAI Educational AI Videos Award\nAI Jobs\nAITopics\nContact\nTwitter\nFacebook\nLinkedIn\nHome / Conferences / AAAI Conference on Artificial Intelligence / AAAI-27 /\nJune 22, 2026\nThe 41st Annual AAAI Conference on Artificial Intelligence\nFebruary 16 – February 23, 2027 | Montréal, Canada\nAAAI-27\nEAAI-27\nIAAI-27\nAttend\nAccommodations and Travel\nJob Fair\nOnsite Childcare\nRegistration Information\nStudent Scholar Volunteer Program\nVisa Letters of Invitation\nCalls\nMain Technical Track\nSpecial Track on AI Alignment\nSpecial Track on AI for Social Impact\nBridge Program\nCommunity Activities\nDemonstration Program\nDoctoral Consortium\nEAAI-27\nIAAI-27\nJournal Track\nNew Faculty Highlights\nStudent Abstract and Poster Program\nSenior Member Presentation Track\nTutorial and Lab Program\nUndergraduate Consortium\nWorkshops\nSponsors\nBecome a Sponsor\nPolicies and Guidelines\nPolicies for AAAI-27 Authors\nConference Organizers\nAAAI-27 Author Kit AISI Timetable for Authors\nNote: all deadlines are “anywhere on earth” (UTC-12)\nPaper submission is now open!\nJuly 21, 2026\nAbstracts due at 11:59 PM UTC-12\nJuly 28, 2026\nFull papers due at 11:59 PM UTC-12\nJuly 31, 2026\nSupplementary material and code due by 11:59 PM UTC-12\nOctober 19-25, 2026\nOctober 24-31, 2026\nAuthor feedback window\nNovember 30, 2026\nNotification of final acceptance or rejection\nDecember 14, 2026\nSubmission of camera-ready files\nFebruary 16-23, 2027\nAAAI-26 Conference\nNote: Deadlines are track-specific and may differ from those listed above. Track-specific deadlines are listed on their respective CFP.\nCall for the Special Track on AI for Social Impact\nSubmission Instructions Submission Site\nAAAI-27 is pleased to continue a special track focused on Artificial Intelligence for Social Impact (AISI). This track recognizes that high quality research conducted in social impact domains often leads to papers that differ from traditional AAAI submissions in multiple dimensions. We invite authors to submit papers that prioritize and delve deeper into one or more of the following key aspects:\nData collection: Addressing the challenges associated with gathering data in social impact domains, such as innovative methods, validation techniques, and strategies to mitigate biases and ensure fairness.\nProblem modeling: Recognizing the intricate nature of problem formulation in social impact contexts, which requires close collaborations with domain experts and balancing various trade-offs in decision-making.\nField tests and evaluation: Highlighting the significance of rigorous experimentation in real-world settings to assess social impact, encompassing well-designed experimental designs, complex evaluation methodologies, and comprehensive analysis.\nThe aim of this track at AAAI-27 is to emphasize these technical challenges and opportunities, and to showcase the social benefits of artificial intelligence.\nThis page outlines the specific track focus of the Special Track on AI for Social Impact (AISI), as well as review criteria unique to this track. For complete information about the following topics pertaining to all technical tracks and focus areas please refer to the main AAAI-27 website .\nSubmissions to this special track will follow the regular AAAI technical paper submission procedure but the authors need to select the AISI special track. There will be no transfer of papers between the AAAI-27 main track and the AISI special track; therefore, authors will need to decide to which track they want to submit their paper (note that only this special track offers a set of AISI keywords). Papers submitted to this track will be evaluated using the following criteria which are different from the criteria for the main track. For acceptance into this track, typically we would expect papers to have a high score on some (but not necessarily all) of these criteria. As a reference, papers accepted for AAAI-26 AISI special track can be found here .\nSignificance of the problem\nExcellent: The social impact problem considered by this paper is significant and has not been adequately addressed by the AI community.\nGood: This paper represents a new take on a significant social impact problem that has been considered in the AI community before.\nFair: The social impact problem considered by this paper has some significance and this paper represents a new take on the problem.\nPoor: The problem considered by limited immediate potential for social impact.\nEngagement with literature\nExcellent: Shows an excellent understanding of other literature on the problem, including that within and outside computer science.\nGood: Shows a strong but less than comprehensive understanding of other literature on the problem, including relevant work both within and outside computer science.\nFair: shows a moderate understanding of other literature on the topic, but does not engage in depth or misses some relevant areas entirely (e.g., entirely failing to engage with relevant work outside of computer science).\nPoor: Does not engage sufficiently with other literature on the topic.\nSignificance to the AI community\nIs the work likely to impact what AI researchers do in other application areas? This may be accomplished through traditional technical novelty (examples: new algorithms, models, data gathering techniques, etc), or through improved scientific insight into designing AI in societal settings (examples: improved understanding of problem formulations, empirical evidence on how AI interacts with human decision makers and organizations, evidence on when and why AI improves outcomes in practice).\nExcellent: Introduces highly novel technical ideas or scientific insights that are likely to significantly impact AI research in other application areas.\nGood: Substantially improves upon existing techniques or contributes scientific understanding with the potential to significantly impact AI research in at least related applications.\nFair: Moderately improves on existing techniques or understanding, with some impact on AI research in related application areas.\nPoor: This paper is unlikely to impact AI research outside its own specific application setting.\nSoundness\nExcellent: Claims are well supported by appropriate methods; strengths and weaknesses are carefully evaluated by the authors.\nGood: The key claims of the paper are well supported but some other aspects are not.\nFair: Some important claims are not well supported by the evidence provided\nPoor: Significant portions of the paper not supported with appropriate evidence and methods.\nFacilitation of follow-up work\nExcellent: Excellent facilitation of follow-up work: open-source code; public datasets; and a very clear description of how to use these elements in practice.\nGood: Strong facilitation of follow-up work: some elements are shared publicly (data, code, or a running system) and little effort would be required to replicate the results or apply them to a new domain.\nFair: Adequate facilitation of follow-up work: moderate effort would be required to replicate the results or apply them to a new domain.\nPoor: Weak facilitation of follow-up work: considerable effort would be required to replicate the results or apply them to a new domain.\nScope and promise for social impact :\nIs the paper’s research likely to impact practice, for example through real-world deployment of a system, impact on policy, or changing how practitioners use AI in a specific application area?\nExcellent: Likelihood of social impact is extremely high: the paper’s ideas are already being used in practice or could be immediately.\nGood: Likelihood of social impact is high: the paper’s ideas have a clear path to impact practice.\nFair: Likelihood of social impact is moderate: this paper gets us closer to its goal, but considerably more work would be required before the paper’s ideas could impact practice.\nPoor: Likelihood of social impact is low: the ideas proposed in this paper are unlikely to make a significant impact on the proposed problem.\nPlease refer to AAAI-27 Author policies for additional information.\nQuestions and Suggestions\nConcerning author instructions, OpenReview issues, write to workflowchairs@aaai.zendesk.com .\nConcerning conference registration, write to aaai27@aaai.org .\nConcerning suggestions for the program and other inquiries, write to the AAAI-27 AISI Program Cochairs: aisi27chairs@aaai.org .\nOrganizers\nAndrew Perrault (The Ohio State University, USA)\nBryan Wilder (Carnegie Mellon University, USA)\nAI for Social Impact Keywords\nAISI: Other Social Impact\nAISI: Accessibility & Disability\nAISI: Agriculture and Food\nAISI: Climate\nAISI: Computational Social Science and Humanities\nAISI: Disaster Mitigation and Response\nAISI: Education\nAISI: Energy\nAISI: Environmental Sustainability\nAISI: Healthcare\nAISI: Low and Middle-Income Countries\nAISI: Mobility / Transportation\nAISI: Natural Sciences\nAISI: Philosophical and Ethical Issues\nAISI: Policy and Social Development\nAISI: Public Health\nAISI: Security and Privacy\nAISI: Social Networks and Social Media\nAISI: Social Welfare, Justice, Fairness and Equality\nAISI: Urban Planning\nCategories: AAAI Conference\nWe use cookies on our website to give you the most relevant experience by remembering your preferences and repeat visits. By clicking “Accept All”, you consent to the use of ALL the cookies. However, you may visit \"Cookie Settings\" to provide a controlled consent. Cookie Settings Accept All Manage consent Close\nPrivacy Overview\nThis website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience. Necessary Necessary Always Enabled Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously.\nCookie Duration Description\ncookielawinfo-checkbox-analytics 11 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category \"Analytics\".\ncookielawinfo-checkbox-functional 11 months The cookie is set by GDPR cookie consent to record the user consent for the cookies in the category \"Functional\".\ncookielawinfo-checkbox-necessary 11 months This cookie is set by GDPR Cookie Consent plugin. The cookies is used to store the user consent for the cookies in the category \"Necessary\".\ncookielawinfo-checkbox-others 11 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category \"Other.\ncookielawinfo-checkbox-performance 11 months This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category \"Performance\".\nviewed_cookie_policy 11 months The cookie is set by the GDPR Cookie Consent plugin and is used to store whether or not user has consented to the use of cookies. It does not store any personal data.\nFunctional Functional Functional cookies help to perform certain functionalities like sharing the content of the website on social media platforms, collect feedbacks, and other third-party features. Performance Performance Performance cookies are used to understand and analyze the key performance indexes of the website which helps in delivering a better user experience for the visitors. Analytics Analytics Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc. Advertisement Advertisement Advertisement cookies are used to provide visitors with relevant ads and marketing campaigns. These cookies track visitors across websites and collect information to provide customized ads. Others Others Other uncategorized cookies are those that are being analyzed and have not been classified into a category as yet. SAVE & ACCEPT\nWe are using cookies to give you the best experience on our website.\nYou can find out more about which cookies we are using or switch them off in settings .\nAccept Close GDPR Cookie Settings\nPrivacy Overview\nStrictly Necessary Cookies\nPowered by GDPR Cookie Compliance Privacy Overview\nThis website uses cookies so that we can provide you with the best user experience possible. Cookie information is stored in your browser and performs functions such as recognising you when you return to our website and helping our team to understand which sections of the website you find most interesting and useful.\nStrictly Necessary Cookies\nStrictly Necessary Cookie should be enabled at all times so that we can save your preferences for cookie settings.\nEnable or Disable Cookies Enabled Disabled Enable All Save Settings",
+    "rows": [
+      [
+        "Cookie",
+        "Duration",
+        "Description"
+      ],
+      [
+        "cookielawinfo-checkbox-analytics",
+        "11 months",
+        "This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category \"Analytics\"."
+      ],
+      [
+        "cookielawinfo-checkbox-functional",
+        "11 months",
+        "The cookie is set by GDPR cookie consent to record the user consent for the cookies in the category \"Functional\"."
+      ],
+      [
+        "cookielawinfo-checkbox-necessary",
+        "11 months",
+        "This cookie is set by GDPR Cookie Consent plugin. The cookies is used to store the user consent for the cookies in the category \"Necessary\"."
+      ],
+      [
+        "cookielawinfo-checkbox-others",
+        "11 months",
+        "This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category \"Other."
+      ],
+      [
+        "cookielawinfo-checkbox-performance",
+        "11 months",
+        "This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category \"Performance\"."
+      ],
+      [
+        "viewed_cookie_policy",
+        "11 months",
+        "The cookie is set by the GDPR Cookie Consent plugin and is used to store whether or not user has consented to the use of cookies. It does not store any personal data."
+      ]
+    ],
+    "row_sections": [
+      "Privacy Overview",
+      "Privacy Overview",
+      "Privacy Overview",
+      "Privacy Overview",
+      "Privacy Overview",
+      "Privacy Overview",
+      "Privacy Overview"
+    ],
+    "cache_file": "work/cache/774e53413252ba3abe.html"
+  },
+  {
+    "url": "https://sigir2027.org/pages/submit-tracks.html",
+    "final_url": "https://sigir2027.org/pages/submit-tracks.html",
+    "http_status": 200,
+    "ok": true,
+    "checked_at": "2026-11-06T08:10:49+00:00",
+    "headers": {
+      "access-control-allow-origin": "*",
+      "cache-control": "max-age=600",
+      "content-type": "text/html; charset=utf-8",
+      "last-modified": "Fri, 06 Nov 2026 03:39:56 GMT"
+    },
+    "sha256": "715785044f262b86520efff20b8531da0a450fe81ebc2a9b71433add7171b298",
+    "bytes": 9581,
+    "error": null,
+    "links": [
+      {
+        "url": "https://sigir2027.org/pages/submit-tracks.html",
+        "title": "Tracks overview"
+      },
+      {
+        "url": "https://sigir2027.org/pages/submit-full.html",
+        "title": "Full papers"
+      },
+      {
+        "url": "https://sigir2027.org/pages/submit-short.html",
+        "title": "Short papers"
+      },
+      {
+        "url": "https://sigir2027.org/pages/submit-resource.html",
+        "title": "Resource"
+      },
+      {
+        "url": "https://sigir2027.org/pages/submit-reproducibility.html",
+        "title": "Reproducibility and Replicability Track"
+      },
+      {
+        "url": "https://sigir2027.org/pages/submit-demo.html",
+        "title": "Demonstrations"
+      },
+      {
+        "url": "https://sigir2027.org/pages/submit-perspectives.html",
+        "title": "Perspectives"
+      },
+      {
+        "url": "https://sigir2027.org/pages/submit-tutorials.html",
+        "title": "Tutorials"
+      },
+      {
+        "url": "https://sigir2027.org/pages/submit-workshops.html",
+        "title": "Workshops"
+      },
+      {
+        "url": "https://sigir2027.org/pages/submit-dc.html",
+        "title": "Doctoral Colloquium"
+      },
+      {
+        "url": "https://sigir2027.org/pages/submit-industry.html",
+        "title": "SIRIP / industry"
+      },
+      {
+        "url": "https://sigir2027.org/pages/submit-theme-days.html",
+        "title": "Theme days"
+      }
+    ],
+    "text": "Tracks overview · SIGIR 2027\nSubmit\nImportant Dates\nTracks overview Full papers Short papers Resource Reproducibility and Replicability Track Demonstrations Perspectives Tutorials Workshops Doctoral Colloquium SIRIP / industry Theme days\nTime zone: Anywhere on Earth (AoE). All deadlines are 11:59 pm AoE unless otherwise stated in the track call.\nCall for Full Papers\nFull paper abstract submission 14 January 2027 Full paper submission 21 January 2027 Full paper notification 5 April 2027 Camera-ready submission 30 April 2027 Author registration 30 April 2027\nFull paper submission is not possible without a previously submitted abstract.\nCall for Short Papers\nAbstract submission TBD Short paper submission TBD Short paper notification TBD Camera-ready submission TBD Author registration TBD\nCall for Resource Papers\nAbstract submission 4 February 2027 Paper submission 11 February 2027 Notification 5 April 2027 Camera-ready submission 30 April 2027 Author registration 30 April 2027\nCall for Reproducibility and Replicability Track\nReproducibility and Replicability Track abstract submission 4 February 2027 Paper submission 11 February 2027 Notification 5 April 2027 Camera-ready submission 30 April 2027 Author registration 30 April 2027\nCall for Perspectives Papers\nPerspective paper abstract submission 28 January 2027 Perspective paper submission 4 February 2027 Perspective paper notification 12 April 2027 Camera-ready submission 30 April 2027 Author registration 30 April 2027\nCall for Demonstration Papers\nDemo abstract submission 4 February 2027 Demo paper submission 11 February 2027 Demo notification 5 April 2027 Camera-ready submission 30 April 2027 Author registration 30 April 2027\nCall for Tutorials\nProposed dates\nTutorial proposal submission 25 February 2027 Acceptance notification 5 April 2027 Camera-ready tutorial summary 30 April 2027 Author registration 30 April 2027 Tutorial day TBD\nCall for Workshops\nWorkshop proposal submission 15 January 2027 Workshop notification 15 February 2027 Camera-ready submission 29 April 2027\nSuggested timelines for workshop submissions\nWorkshop paper submission 17 April 2027 (recommended) Workshop paper notification 17 May 2027 (recommended) Workshop day 23 July 2027\nCall for Doctoral Colloquium Papers\nDoctoral Colloquium submission deadline 25 February 2027 Doctoral Colloquium notification 5 April 2027 Camera-ready submission (extended abstract) 30 April 2027 Author registration 30 April 2027 Doctoral Colloquium (in person, San Jose) 18 July 2027\nCall for SIRIP / Industry\nAbstract submission TBD SIRIP paper submission TBD SIRIP paper notification TBD Camera-ready submission TBD Author registration TBD\nCall for Theme Days\nProposal submission TBD Proposal notification TBD ↑",
+    "rows": [],
+    "row_sections": [],
+    "cache_file": "work/cache/823ae7cb2f71073bb0.html"
+  },
+  {
+    "url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
+    "final_url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
+    "http_status": 200,
+    "ok": true,
+    "checked_at": "2026-11-06T08:10:48+00:00",
+    "headers": {
+      "content-security-policy": "script-src 'self' 'nonce-BY/471DeB5f61o6pvZTFiQ==' cvpr.thecvf.com *.cvpr.thecvf.com *.cvpr.thecvf.com:5173 *.cvpr.thecvf.com:5174 js.braintreegateway.com cdn.jsdelivr.net code.jquery.com cdnjs.cloudflare.com www.gstatic.com d3js.org *.bootstrapcdn.com slideslive.com *.googleapis.com *.googletagmanager.com *.google-analytics.com kit.fontawesome.com *.fontawesome.com ieee.org *.google.com cmp.osano.com *.cmp.osano.com snap.licdn.com *.algolia.net *.algolianet.com; worker-src 'self' blob: data:; upgrade-insecure-requests; frame-src 'self' cvpr.thecvf.com *.cvpr.thecvf.com slideslive.com *.braintreegateway.com *.youtube.com *.youtube-nocookie.com *.google.com bytez.com *.vimeo.com vimeo.com youtube.com; img-src 'self' * blob: data:; form-action 'self' atconf://* iclr://* icml://* neurips://* colm://*; media-src 'self' cvpr.thecvf.com *.cvpr.thecvf.com *.gstatic.com *.cmp.osano.com cmp.osano.com px.ads.linkedin.com snap.licdn.com *.googleapis.com *.stream-io-cdn.com blob:; frame-ancestors 'self'; base-uri 'self'; connect-src 'self' cvpr.thecvf.com wss://vite.cvpr.thecvf.com *.cvpr.thecvf.com *.fontawesome.com cdn.jsdelivr.net slideslive.com *.sandbox.braintree-api.com *.braintreegateway.com *.braintree-api.com *.api.osano.com cmp.osano.com wss://chat.stream-io-api.com chat.stream-io-api.com *.stream-io-api.com px.ads.linkedin.com snap.licdn.com firestore.googleapis.com *.googleapis.com *.algolianet.com *.algolia.net *.google-analytics.com *.analytics.google.com *.googletagmanager.com www.google.com; style-src 'self' 'unsafe-inline' cdnjs.cloudflare.com cdn.jsdelivr.net *.googleapis.com cdn.jsdelivr.net/npm/bootstrap* *.bootstrapcdn.com *.fontawesome.com ieee.org *.braintreegateway.com *.ieee.org snap.licdn.com data:; font-src 'self' www.gstatic.com fonts.gstatic.com cdnjs.cloudflare.com *.fontawesome.com cdn.jsdelivr.net data:; default-src 'self' cvpr.thecvf.com *.cvpr.thecvf.com *.gstatic.com *.cmp.osano.com cmp.osano.com px.ads.linkedin.com snap.licdn.com *.googleapis.com; report-uri /csp-violation-report/",
+      "content-type": "text/html; charset=utf-8",
+      "x-frame-options": "SAMEORIGIN"
+    },
+    "sha256": "de431a06e35a096f7bc6289a099da4903c540f6d3ae943cfdb0d11c0f3b40340",
+    "bytes": 45008,
+    "error": null,
+    "links": [
+      {
+        "url": "https://cvpr.thecvf.com/Conferences/2027/Dates",
+        "title": "Skip to yearly menu bar"
+      },
+      {
+        "url": "https://cvpr.thecvf.com/",
+        "title": ""
+      },
+      {
+        "url": "https://cvpr.thecvf.com/Conferences/2025/CodeOfConduct",
+        "title": "Code of Conduct"
+      },
+      {
+        "url": "https://cvpr.thecvf.com/Profile/create",
+        "title": "Create Profile"
+      },
+      {
+        "url": "https://cvpr.thecvf.com/Conferences/2024/PrivacyPolicy",
+        "title": "Privacy Policy"
+      },
+      {
+        "url": "https://support.conferences.computer.org/cvpr/help-desk",
+        "title": "Contact CVPR"
+      },
+      {
+        "url": "https://cvpr.thecvf.com/FAQ",
+        "title": "HELP/FAQ"
+      },
+      {
+        "url": "https://cvpr.thecvf.com/resetpassword",
+        "title": "Reset / Forgot Password"
+      },
+      {
+        "url": "https://cvpr.thecvf.com/MyStuff",
+        "title": "My Stuff"
+      },
+      {
+        "url": "https://cvpr.thecvf.com/accounts/login?nextp=/ ",
+        "title": "Login"
+      },
+      {
+        "url": "https://cvpr.thecvf.com/Conferences/2027",
+        "title": "2027"
+      },
+      {
+        "url": "https://cvpr.thecvf.com/Conferences/2026",
+        "title": "2026"
+      },
+      {
+        "url": "https://cvpr.thecvf.com/Conferences/2025",
+        "title": "2025"
+      },
+      {
+        "url": "https://cvpr.thecvf.com/Conferences/2024",
+        "title": "2024"
+      },
+      {
+        "url": "https://cvpr.thecvf.com/Conferences/2023",
+        "title": "2023"
+      },
+      {
+        "url": "https://cvpr.thecvf.com/Conferences/2027/CallForPapers",
+        "title": "Call for Papers"
+      },
+      {
+        "url": "https://cvpr.thecvf.com/Conferences/2027/CallForWorkshops",
+        "title": "Call for Workshops"
+      },
+      {
+        "url": "https://cvpr.thecvf.com/Conferences/2027/AuthorGuidelines",
+        "title": "Author Guidelines"
+      },
+      {
+        "url": "https://cvpr.thecvf.com/Conferences/2027/LiabilityWaiver",
+        "title": "Liability Waiver"
+      },
+      {
+        "url": "https://cvpr.thecvf.com/Conferences/2027/CompleteYourORProfile",
+        "title": "Complete Your OpenReview Profile"
+      },
+      {
+        "url": "https://cvpr.thecvf.com/Conferences/2027/CodeOfConduct",
+        "title": "Code of Conduct / Privacy Policy"
+      },
+      {
+        "url": "https://cvpr.thecvf.com/Conferences/2027/ExhibitorInformation",
+        "title": "Exhibitor Information"
+      },
+      {
+        "url": "https://cvpr.thecvf.com/Conferences/2027/ExpoSchedule",
+        "title": "Expo Schedule"
+      },
+      {
+        "url": "https://hallerickson.ungerboeck.com/prod/app85.cshtml?aat=50304b564b36507573497a7a526b4761747257464c613152707a675736626252374d392b4e4366316d4d453d",
+        "title": "Exhibitor List and Floorplan"
+      },
+      {
+        "url": "https://cvpr.thecvf.com/Conferences/2027/Organizers",
+        "title": "Organizing Committee"
+      },
+      {
+        "url": "https://cvpr.thecvf.com/Conferences/2027/ProgramCommittee",
+        "title": "Program Committee"
+      },
+      {
+        "url": "https://cvpr.thecvf.com/set_timezone?nextp=/Conferences/2027/Dates",
+        "title": "Conference local time zone"
+      },
+      {
+        "url": "https://cvpr.thecvf.com/Help/Contact?select=website",
+        "title": "Website and Invitation Letter Help"
+      },
+      {
+        "url": "https://www.computer.org/",
+        "title": "IEEE Computer Society"
+      },
+      {
+        "url": "https://www.thecvf.com/",
+        "title": "The Computer Vision Foundation"
+      },
+      {
+        "url": "https://www.computer.org/csdl/proceedings/1000147",
+        "title": "CVPR Proceedings"
+      },
+      {
+        "url": "https://cvpr.thecvf.com/Conferences/2026/CodeOfConduct",
+        "title": "Code of Conduct"
+      },
+      {
+        "url": "https://openaccess.thecvf.com/menu",
+        "title": "CVF Proceedings"
+      }
+    ],
+    "text": "2027 Dates and Deadlines Skip to yearly menu bar Skip to main content\nMain Navigation\nCVPR\nCode of Conduct\nCreate Profile\nPrivacy Policy\nContact CVPR\nHELP/FAQ\nReset / Forgot Password\nMy Stuff\nReset Password\nLogin\nSelect Year: (2027)\n2027\n2026\n2025\n2024\n2023\nDates\nCalls\nCall for Papers\nCall for Workshops\nGuides\nAuthor Guidelines\nLiability Waiver\nComplete Your OpenReview Profile\nAttend\nCode of Conduct / Privacy Policy\nExpo\nExhibitor Information\nExpo Schedule\nExhibitor List and Floorplan\nOrganization\nOrganizing Committee\nProgram Committee\nCVPR 2027 Meeting Dates\nWorkshops and Tutorials\nJune 20-21, 2027\nMain Conference Sessions June 22-25, 2027\nYour time zone is: Conference local time zone\nDates and Deadlines\nPaper Submissions\nPaper Registration Deadline Nov 10 '26 (Anywhere on Earth)\nSubmission Deadline Nov 16 '26 (Anywhere on Earth)\nSupplementary Materials Deadline Nov 23 '26 (Anywhere on Earth)\nReviews Released Jan 25 '27 (Anywhere on Earth)\nFinal Decisions Feb 25 '27 (Anywhere on Earth)\nWorkshops\nWorkshop Proposal Deadline Nov 04 '26 (Anywhere on Earth)\nWorkshop Proposal Decision Dec 23 '26 02:00 AM UTC\nSuccessful Page Load\nContact Us\nCVPR Help Desk\nPlease contact us with questions about the following topics:\nAuthor - Paper Submission, Author - Open Review Issues, Author - Camera-Ready Paper, Registration - General, Registration - Cancellation, Childcare/Guests, Expo/Guests, Lodging, Visa Letter, Reviewer - Open Review Issues, Reviewer - General Issues, Area Chair Issues,\nWebsite and Invitation Letter Help\nUse the website help link for issues including login, inactive accounts, invitation letters papers not associated with a registration.\nUseful links\nIEEE Computer Society\nThe Computer Vision Foundation\nCVPR Proceedings\nCode of Conduct\nCVF Proceedings",
+    "rows": [
+      [
+        "Workshops and Tutorials",
+        "June 20-21, 2027"
+      ],
+      [
+        "Main Conference Sessions",
+        "June 22-25, 2027"
+      ],
+      [
+        "Paper Submissions"
+      ],
+      [
+        "",
+        "Paper Registration Deadline",
+        "Nov 10 '26 (Anywhere on Earth)",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Submission Deadline",
+        "Nov 16 '26 (Anywhere on Earth)",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Supplementary Materials Deadline",
+        "Nov 23 '26 (Anywhere on Earth)",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Reviews Released",
+        "Jan 25 '27 (Anywhere on Earth)",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Final Decisions",
+        "Feb 25 '27 (Anywhere on Earth)",
+        "",
+        ""
+      ],
+      [
+        "Workshops"
+      ],
+      [
+        "",
+        "Workshop Proposal Deadline",
+        "Nov 04 '26 (Anywhere on Earth)",
+        "",
+        ""
+      ],
+      [
+        "",
+        "Workshop Proposal Decision",
+        "Dec 23 '26 02:00 AM UTC",
+        "",
+        ""
+      ],
+      [
+        "",
+        "IEEE Computer Society"
+      ],
+      [
+        "",
+        "The Computer Vision Foundation"
+      ]
+    ],
+    "row_sections": [
+      "CVPR 2027 Meeting Dates",
+      "CVPR 2027 Meeting Dates",
+      "Dates and Deadlines",
+      "Dates and Deadlines",
+      "Dates and Deadlines",
+      "Dates and Deadlines",
+      "Dates and Deadlines",
+      "Dates and Deadlines",
+      "Dates and Deadlines",
+      "Dates and Deadlines",
+      "Dates and Deadlines",
+      "Contact Us",
+      "Contact Us"
+    ],
+    "cache_file": "work/cache/d7914b0b60bdc07177.html"
+  },
+  {
+    "url": "https://neurips.cc/virtual/2026/events/competition",
+    "final_url": "https://neurips.cc/virtual/2026/events/competition",
+    "http_status": 0,
+    "ok": false,
+    "checked_at": "2026-11-06T08:10:54+00:00",
+    "headers": {},
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0,
+    "error": "curl: (35) LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to neurips.cc:443",
+    "links": [],
+    "text": "",
+    "rows": [],
+    "row_sections": [],
+    "cache_file": "work/cache/fb15edb457fdc73a7b.html"
+  },
+  {
+    "url": "https://ieeebibm.org/BIBM2026/",
+    "final_url": "https://ieeebibm.org/BIBM2026/",
+    "http_status": 200,
+    "ok": true,
+    "checked_at": "2026-11-06T08:10:54+00:00",
+    "headers": {
+      "last-modified": "Fri, 23 Jan 2026 05:50:57 GMT",
+      "content-type": "text/html"
+    },
+    "sha256": "2e7c738cd050d5caa0e29b6ebf66c02b2d3eb8548cc35b1bada6263516b9ec27",
+    "bytes": 417,
+    "error": null,
+    "links": [
+      {
+        "url": "https://www3.cs.stonybrook.edu/~bibm2026/",
+        "title": "link to BIBM 2026"
+      }
+    ],
+    "text": "Redirecting to BIBM 2026...\nIf you are not redirected automatically, follow this link to BIBM 2026 .",
+    "rows": [],
+    "row_sections": [],
+    "cache_file": "work/cache/bfb38c1071021c308d.html"
+  }
+]

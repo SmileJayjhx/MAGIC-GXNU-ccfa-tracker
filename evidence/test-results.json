@@ -1,0 +1,13 @@
+{
+  "verified_at": "2026-11-09T04:13:55+00:00",
+  "python": {
+    "command": "python3 -m unittest discover -s tests -v",
+    "passed": 39
+  },
+  "javascript": {
+    "command": "node --test tests/*.test.mjs",
+    "passed": 12
+  },
+  "total_passed": 51,
+  "browser_evidence": "evidence/combined-view-validation.json"
+}

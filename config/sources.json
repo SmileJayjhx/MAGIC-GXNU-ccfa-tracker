@@ -1,0 +1,284 @@
+{
+  "catalog_url": "https://ccfddl.com/conference/allconf.json",
+  "workshop_url": "https://aiworkshoptracker.com/api/workshops.json",
+  "excluded_workshop_slugs": [
+    "neurips-2026-a2netops",
+    "neurips-2026-aimointerp-challenge",
+    "neurips-2026-paiec"
+  ],
+  "conferences": [
+    {
+      "title": "ICML",
+      "catalog_title": "ICML"
+    },
+    {
+      "title": "ICLR",
+      "catalog_title": "ICLR"
+    },
+    {
+      "title": "NeurIPS",
+      "catalog_title": "NeurIPS"
+    },
+    {
+      "title": "KDD",
+      "catalog_title": "SIGKDD"
+    },
+    {
+      "title": "AAAI",
+      "catalog_title": "AAAI"
+    },
+    {
+      "title": "WWW",
+      "catalog_title": "WWW"
+    },
+    {
+      "title": "CVPR",
+      "catalog_title": "CVPR"
+    },
+    {
+      "title": "SIGIR",
+      "catalog_title": "SIGIR"
+    },
+    {
+      "title": "ICDM",
+      "catalog_title": "ICDM"
+    },
+    {
+      "title": "BIBM",
+      "catalog_title": "BIBM"
+    }
+  ],
+  "official_sources": [
+    {
+      "id": "neurips26-paiec",
+      "conference": "NeurIPS",
+      "year": 2026,
+      "url": "https://aims.stanford.edu/competition",
+      "adapter": "paiec",
+      "title": "Predictive AI Evaluation Competition",
+      "kind": "competition",
+      "timezone": "AoE",
+      "precision": "minute"
+    },
+    {
+      "id": "www27-dates",
+      "conference": "WWW",
+      "year": 2027,
+      "url": "https://www2027.thewebconf.org/important-dates/",
+      "adapter": "www_dates",
+      "timezone": "AoE",
+      "clock": "23:59:00",
+      "precision": "minute"
+    },
+    {
+      "id": "kdd27-ads",
+      "conference": "KDD",
+      "year": 2027,
+      "url": "https://kdd2027.kdd.org/applied-data-science-ads-track-call-for-papers/",
+      "adapter": "kdd_track",
+      "title": "Applied Data Science · 第一轮",
+      "kind": "track",
+      "timezone": "AoE",
+      "clock": "23:59:59",
+      "precision": "day_end"
+    },
+    {
+      "id": "kdd27-datasets",
+      "conference": "KDD",
+      "year": 2027,
+      "url": "https://kdd2027.kdd.org/datasets-and-benchmarks-track-call-for-papers/",
+      "adapter": "kdd_track",
+      "title": "Datasets & Benchmarks",
+      "kind": "track",
+      "timezone": "AoE",
+      "clock": "23:59:59",
+      "precision": "day_end"
+    },
+    {
+      "id": "kdd27-ai4science",
+      "conference": "KDD",
+      "year": 2027,
+      "url": "https://kdd2027.kdd.org/ai4sciences-track-call-for-papers/",
+      "adapter": "kdd_track",
+      "title": "AI for Sciences",
+      "kind": "track",
+      "timezone": "AoE",
+      "clock": "23:59:59",
+      "precision": "day_end"
+    }
+  ],
+  "extra_discovery_sources": [
+    {
+      "conference": "NeurIPS",
+      "year": 2026,
+      "url": "https://aimo-interp.github.io/"
+    },
+    {
+      "conference": "NeurIPS",
+      "year": 2026,
+      "url": "https://neurips.cc/Conferences/2026/CallForCompetitions"
+    },
+    {
+      "conference": "NeurIPS",
+      "year": 2026,
+      "url": "https://neurips.cc/virtual/2026/events/competition"
+    }
+  ],
+  "workshops_enabled": false,
+  "journal_monitor": {
+    "enabled": true,
+    "topic_filter": null,
+    "catalog_edition": "第七版，2026-04-09 勘误后正式版",
+    "catalog_url": "https://www.ccf.org.cn/Academic_Evaluation/By_category/",
+    "detail_batch_size": 32,
+    "journals": [
+      {
+        "id": "TPAMI",
+        "title": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+        "ccf_rank": "A",
+        "institution_rank": "A",
+        "rank_note": "CCF A",
+        "explicit_exception": false
+      },
+      {
+        "id": "TKDE",
+        "title": "IEEE Transactions on Knowledge and Data Engineering",
+        "ccf_rank": "A",
+        "institution_rank": "A",
+        "rank_note": "CCF A",
+        "explicit_exception": false
+      },
+      {
+        "id": "PR",
+        "title": "Pattern Recognition",
+        "ccf_rank": "B",
+        "institution_rank": "A",
+        "rank_note": "CCF B · 单位按 A 计",
+        "explicit_exception": true
+      },
+      {
+        "id": "IJCV",
+        "title": "International Journal of Computer Vision",
+        "ccf_rank": "A",
+        "institution_rank": "A",
+        "rank_note": "CCF A",
+        "explicit_exception": false
+      },
+      {
+        "id": "JMLR",
+        "title": "Journal of Machine Learning Research",
+        "ccf_rank": "A",
+        "institution_rank": "A",
+        "rank_note": "CCF A",
+        "explicit_exception": false
+      },
+      {
+        "id": "AI",
+        "title": "Artificial Intelligence",
+        "ccf_rank": "A",
+        "institution_rank": "A",
+        "rank_note": "CCF A",
+        "explicit_exception": false
+      },
+      {
+        "id": "TIP",
+        "title": "IEEE Transactions on Image Processing",
+        "ccf_rank": "A",
+        "institution_rank": "A",
+        "rank_note": "CCF A",
+        "explicit_exception": false
+      },
+      {
+        "id": "TMM",
+        "title": "IEEE Transactions on Multimedia",
+        "ccf_rank": "A",
+        "institution_rank": "A",
+        "rank_note": "CCF A",
+        "explicit_exception": false
+      },
+      {
+        "id": "TVCG",
+        "title": "IEEE Transactions on Visualization and Computer Graphics",
+        "ccf_rank": "A",
+        "institution_rank": "A",
+        "rank_note": "CCF A",
+        "explicit_exception": false
+      }
+    ],
+    "sources": [
+      {
+        "id": "tpami-cs-calls",
+        "journal": "TPAMI",
+        "adapter": "ieee_cs",
+        "code": "tp",
+        "url": "https://www.computer.org/publications/author-resources/calls-for-papers"
+      },
+      {
+        "id": "tkde-cs-calls",
+        "journal": "TKDE",
+        "adapter": "ieee_cs",
+        "code": "tk",
+        "url": "https://www.computer.org/publications/author-resources/calls-for-papers"
+      },
+      {
+        "id": "tvcg-cs-calls",
+        "journal": "TVCG",
+        "adapter": "ieee_cs",
+        "code": "tg",
+        "url": "https://www.computer.org/publications/author-resources/calls-for-papers"
+      },
+      {
+        "id": "ijcv-collections",
+        "journal": "IJCV",
+        "adapter": "springer",
+        "url": "https://link.springer.com/journal/11263/collections"
+      },
+      {
+        "id": "jmlr-special-issues",
+        "journal": "JMLR",
+        "adapter": "jmlr",
+        "url": "https://www.jmlr.org/special_issues/list.html"
+      },
+      {
+        "id": "pr-publisher-calls",
+        "journal": "PR",
+        "adapter": "elsevier",
+        "url": "https://www.sciencedirect.com/journal/pattern-recognition/about/call-for-papers"
+      },
+      {
+        "id": "ai-publisher-calls",
+        "journal": "AI",
+        "adapter": "elsevier",
+        "url": "https://www.sciencedirect.com/journal/artificial-intelligence/about/call-for-papers"
+      },
+      {
+        "id": "tip-sps-calls",
+        "journal": "TIP",
+        "adapter": "sps",
+        "url": "https://signalprocessingsociety.org/event-categories/special-issue-deadlines"
+      },
+      {
+        "id": "tmm-sps-calls",
+        "journal": "TMM",
+        "adapter": "sps",
+        "url": "https://signalprocessingsociety.org/event-categories/special-issue-deadlines"
+      },
+      {
+        "id": "pr-discovery-fallback",
+        "journal": "PR",
+        "adapter": "huiban",
+        "url": "https://www.myhuiban.com/journal/198",
+        "discovery_only": true
+      }
+    ],
+    "known_calls": [
+      {
+        "journal": "TKDE",
+        "title": "CLOSED: Data and Knowledge Empowered Generative Artificial Intelligence (DK-GenAI)",
+        "url": "https://www.computer.org/digital-library/journals/tk/cfp-data-knowledge-empowered-genai",
+        "source_id": "tkde-known-call",
+        "source_url": "https://www.computer.org/publications/author-resources/calls-for-papers"
+      }
+    ]
+  }
+}

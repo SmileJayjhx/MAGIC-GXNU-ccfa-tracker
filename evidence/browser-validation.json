@@ -1,0 +1,23 @@
+{
+  "observed_at": "2026-11-06",
+  "iframe_parent_origin": "http://127.0.0.1:8766",
+  "iframe_child_origin": "http://127.0.0.1:8765",
+  "timer_evidence": "\t\t\t456 text ticks=310; intervals_ms=999,10,992,1000,1001,1000,1000,1000; visibility=visible; width=680; scroll=680",
+  "previous_sample_ms": [
+    998,
+    1002,
+    998,
+    1002,
+    1000,
+    1000,
+    1000,
+    999
+  ],
+  "checks": {
+    "real_json_loaded": true,
+    "conference_filter_verified": true,
+    "favorite_filter_verified": true,
+    "source_and_shanghai_times_expanded": true,
+    "notion_client_tested": false
+  }
+}
